@@ -29,6 +29,14 @@ Python 3.10+ and `pip install -r requirements.txt`. Training uses a GPU; `kaggle
 ## CSI-Bench (Kaggle)
 
 1. Attach the Kaggle dataset `guozhenjennzhu/csi-bench` (HAR task) to a GPU notebook.
+   The paper uses the current release with the `Multitask/HumanActivityRecognition` layout (accessed December 2026)
+   and its official split files. Check that `csibench/c03_build_pool.py` / `kaggle/k01_split_check.py` report these counts:
+
+   | train_id | val_id | test_id | test_cross_device | test_cross_env | test_cross_user | distinct windows |
+   |---|---|---|---|---|---|---|
+   | 21,473 | 4,601 | 4,602 | 9,631 | 6,650 | 12,109 | 55,684 (42,019 × 56 subcarriers, 13,665 × 232) |
+
+   Other releases (e.g. the 39,221-window splits used by some 2026 papers) give different numbers.
 2. Run `csibench/c03_build_pool.py` once to build the normalised pool with the official splits, then the
    training cells `c06`, `c17`, `c19` as needed.
 3. Paste a `kaggle/k*.py` file into a cell and run it. Each one finds the pool under `/kaggle/working` or `/kaggle/input`.
