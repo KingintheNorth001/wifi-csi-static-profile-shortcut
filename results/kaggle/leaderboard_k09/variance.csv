@@ -1,0 +1,21 @@
+dataset,feature,factor,groups,eps2
+CSI-Bench,static profile,user,7,0.05066535923890116
+CSI-Bench,static profile,environment,7,0.05280658921792817
+CSI-Bench,static profile,device,10,0.168176894742428
+CSI-Bench,static profile,activity,5,0.002622791123210168
+CSI-Bench,static profile,context (user+env+device),77,0.6912323292226583
+CSI-Bench,static profile,recording condition,591,0.8479002306938198
+CSI-Bench,static profile,activity within context,5,0.007804380206926981
+CSI-Bench,static profile,activity within user,5,0.0025635072931619886
+CSI-Bench,static profile,activity within environment,5,0.002549661705006046
+CSI-Bench,static profile,activity within device,5,0.0031771960426057013
+CSI-Bench,motion energy (log std),user,7,0.0708476797055781
+CSI-Bench,motion energy (log std),environment,7,0.07277986505845056
+CSI-Bench,motion energy (log std),device,10,0.2333879963597047
+CSI-Bench,motion energy (log std),activity,5,0.181196350515823
+CSI-Bench,motion energy (log std),context (user+env+device),77,0.4864999489398806
+CSI-Bench,motion energy (log std),recording condition,591,0.8445700816975911
+CSI-Bench,motion energy (log std),activity within context,5,0.3533846379788267
+CSI-Bench,motion energy (log std),activity within user,5,0.191010424263084
+CSI-Bench,motion energy (log std),activity within environment,5,0.19153627334336715
+CSI-Bench,motion energy (log std),activity within device,5,0.23823961435466515

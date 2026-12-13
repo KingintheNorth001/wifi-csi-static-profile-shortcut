@@ -1,0 +1,7 @@
+arch,selection,metric,OOD3_official_z,OOD3_sc_z,d_OOD3,d_ID,paper_OOD3
+resnet18,best_val_loss,acc,36.33,60.86,24.52,-13.52,
+resnet18,official,acc,36.33,60.86,24.52,-13.52,
+resnet18,best_val_loss,macro_f1,24.25,49.51,25.27,-17.11,
+resnet18,official,macro_f1,24.25,49.51,25.27,-17.11,
+resnet18,best_val_loss,weighted_f1,35.3,59.21,23.92,-13.77,55.51
+resnet18,official,weighted_f1,35.3,59.21,23.92,-13.77,55.51

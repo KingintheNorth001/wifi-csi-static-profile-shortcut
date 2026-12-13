@@ -1,0 +1,11 @@
+arch,input,official_ID_wF1,OOD3_wF1,heldout_ID_wF1,heldout_ID_mF1,heldout_OOD3_wF1,seeds,swap_official_follow_motion,swap_official_follow_profile
+CNN_w8_robust,sc_z,80.0,63.01,50.79,48.19,56.72,1,78.4,6.13
+ViT,sc_z,71.81,54.63,39.78,35.36,49.7,1,71.14,9.02
+Transformer,sc_z,79.43,48.49,38.96,31.06,44.68,1,78.77,6.04
+CNN_w8_robust,global_z,92.36,47.61,37.31,20.28,46.08,1,25.55,40.35
+Transformer,global_z,95.4,42.69,34.37,14.77,40.36,1,15.45,58.69
+ResNet18,global_z,98.35,35.93,33.66,15.13,38.75,1,18.49,54.63
+ResNet18,sc_z,91.72,64.46,30.97,28.44,46.67,1,91.81,2.56
+ViT,global_z,95.41,43.53,29.92,14.45,37.9,1,16.84,59.19
+CNN_w8,global_z,94.6,45.3,35.5,22.6,41.7,1,25.2,43.4
+CNN_w8,sc_z,81.2,63.1,45.0,39.5,54.5,1,80.9,5.1

@@ -1,0 +1,127 @@
+family,metric,a,b,split,mean_a,mean_b,diff,ci95_a,t,p,test,p_holm,sig_0.05
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8_robust,CSI-Bench ViT,Cross-device,68.15,63.65,4.500000000000007,"[64.95, 71.35]",6.042037700821674,0.026316099150468033,one-sample t (df=2),0.10175705299483374,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8_robust,CSI-Bench ViT,Cross-env,59.8,51.86,7.939999999999998,"[57.56, 62.04]",15.280537124552088,0.004255432349080757,one-sample t (df=2),0.06587886460779774,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8_robust,CSI-Bench ViT,Cross-user,62.47,51.48,10.990000000000002,"[60.09, 64.85]",19.828373307481215,0.0025338024849152975,one-sample t (df=2),0.06587886460779774,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8_robust,CSI-Bench ViT,OOD3,63.47,55.66,7.810000000000002,"[61.73, 65.21]",19.324738295875623,0.0026670589551296463,one-sample t (df=2),0.06587886460779774,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8_robust,CSI-Bench ResNet-18,Cross-device,68.15,63.57,4.580000000000005,"[64.95, 71.35]",6.149451704391835,0.025439263248708436,one-sample t (df=2),0.10175705299483374,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8_robust,CSI-Bench ResNet-18,Cross-env,59.8,50.9,8.899999999999999,"[57.56, 62.04]",17.128057985958893,0.0033913304985793745,one-sample t (df=2),0.06587886460779774,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8_robust,CSI-Bench ResNet-18,Cross-user,62.47,52.07,10.399999999999999,"[60.09, 64.85]",18.763883748662835,0.002828193266559562,one-sample t (df=2),0.06587886460779774,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8_robust,CSI-Bench ResNet-18,OOD3,63.47,55.51,7.960000000000001,"[61.73, 65.21]",19.695892040354664,0.002567871933621742,one-sample t (df=2),0.06587886460779774,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8_robust,CSI-Bench Transformer,Cross-device,68.15,57.8,10.350000000000009,"[64.95, 71.35]",13.89668671188984,0.005138307470656211,one-sample t (df=2),0.06587886460779774,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8_robust,CSI-Bench Transformer,Cross-env,59.8,47.17,12.629999999999995,"[57.56, 62.04]",24.306446332883233,0.0016883253173418959,one-sample t (df=2),0.05409485470986023,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8_robust,CSI-Bench Transformer,Cross-user,62.47,46.67,15.799999999999997,"[60.09, 64.85]",28.506669541237766,0.0012283052111066966,one-sample t (df=2),0.04299068238873438,True
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8_robust,CSI-Bench Transformer,OOD3,63.47,50.55,12.920000000000002,"[61.73, 65.21]",31.968709191128422,0.0009770413619332387,one-sample t (df=2),0.03712757175346307,True
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8_robust,Graph (Sensors 2026),Cross-device,68.15,50.16,17.99000000000001,"[64.95, 71.35]",24.1547240528404,0.001709547046276535,one-sample t (df=2),0.05409485470986023,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8_robust,Graph (Sensors 2026),Cross-env,59.8,44.08,15.719999999999999,"[57.56, 62.04]",30.253154105536385,0.0010908062848169787,one-sample t (df=2),0.039269026253411235,True
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8_robust,Graph (Sensors 2026),Cross-user,62.47,52.19,10.280000000000001,"[60.09, 64.85]",18.54737739771673,0.0028943184449485237,one-sample t (df=2),0.06587886460779774,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8_robust,Graph (Sensors 2026),OOD3,63.47,48.81,14.659999999999997,"[61.73, 65.21]",36.27409262708533,0.0007591229847527829,one-sample t (df=2),0.030164253979356997,True
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8,CSI-Bench ViT,Cross-device,66.3,63.65,2.6499999999999986,"[64.11, 68.49]",5.215834818247184,0.0348479818536071,one-sample t (df=2),0.10175705299483374,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8,CSI-Bench ViT,Cross-env,61.39,51.86,9.530000000000001,"[57.34, 65.44]",10.126652881062212,0.009611070334958146,one-sample t (df=2),0.07157161084709761,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8,CSI-Bench ViT,Cross-user,60.89,51.48,9.410000000000004,"[58.63, 63.15]",17.91054736178367,0.003102825176156958,one-sample t (df=2),0.06587886460779774,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8,CSI-Bench ViT,OOD3,62.86,55.66,7.200000000000003,"[61.42, 64.30]",21.501320369820554,0.00215607276912334,one-sample t (df=2),0.060370037535453516,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8,CSI-Bench ResNet-18,Cross-device,66.3,63.57,2.729999999999997,"[64.11, 68.49]",5.3732939825716235,0.03293382743548419,one-sample t (df=2),0.10175705299483374,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8,CSI-Bench ResNet-18,Cross-env,61.39,50.9,10.490000000000002,"[57.34, 65.44]",11.146756424170261,0.007952401205233068,one-sample t (df=2),0.07157161084709761,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8,CSI-Bench ResNet-18,Cross-user,60.89,52.07,8.82,"[58.63, 63.15]",16.78756936566758,0.0035295579142609087,one-sample t (df=2),0.06587886460779774,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8,CSI-Bench ResNet-18,OOD3,62.86,55.51,7.350000000000001,"[61.42, 64.30]",21.94926454419181,0.0020692379594516087,one-sample t (df=2),0.060007900824096655,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8,CSI-Bench Transformer,Cross-device,66.3,57.8,8.5,"[64.11, 68.49]",16.730036209472107,0.0035537458737755346,one-sample t (df=2),0.06587886460779774,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8,CSI-Bench Transformer,Cross-env,61.39,47.17,14.219999999999999,"[57.34, 65.44]",15.110283732287996,0.004351239269253014,one-sample t (df=2),0.06587886460779774,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8,CSI-Bench Transformer,Cross-user,60.89,46.67,14.219999999999999,"[58.63, 63.15]",27.06567305893344,0.0013623044311790533,one-sample t (df=2),0.04631835066008781,True
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8,CSI-Bench Transformer,OOD3,62.86,50.55,12.310000000000002,"[61.42, 64.30]",36.761285243401524,0.0007391573518687883,one-sample t (df=2),0.030164253979356997,True
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8,Graph (Sensors 2026),Cross-device,66.3,50.16,16.14,"[64.11, 68.49]",31.76738640245645,0.0009894459840166482,one-sample t (df=2),0.03712757175346307,True
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8,Graph (Sensors 2026),Cross-env,61.39,44.08,17.310000000000002,"[57.34, 65.44]",18.393742011667037,0.002942656380571335,one-sample t (df=2),0.06587886460779774,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8,Graph (Sensors 2026),Cross-user,60.89,52.19,8.700000000000003,"[58.63, 63.15]",16.559167061372786,0.0036270637742430657,one-sample t (df=2),0.06587886460779774,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w8,Graph (Sensors 2026),OOD3,62.86,48.81,14.049999999999997,"[61.42, 64.30]",41.957437666108135,0.0005675605864945299,one-sample t (df=2),0.024626506875799568,True
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w32,CSI-Bench ViT,Cross-device,68.03,63.65,4.380000000000003,"[65.94, 70.12]",9.031407782323436,0.012039011421972797,one-sample t (df=2),0.07157161084709761,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w32,CSI-Bench ViT,Cross-env,61.29,51.86,9.43,"[57.49, 65.09]",10.675319683251315,0.008660987462142831,one-sample t (df=2),0.07157161084709761,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w32,CSI-Bench ViT,Cross-user,65.41,51.48,13.93,"[64.29, 66.53]",53.61659499874324,0.00034767623277713106,one-sample t (df=2),0.01634078294052516,True
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w32,CSI-Bench ViT,OOD3,64.91,55.66,9.25,"[63.27, 66.55]",24.274954500018353,0.0016926975552168664,one-sample t (df=2),0.05409485470986023,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w32,CSI-Bench ResNet-18,Cross-device,68.03,63.57,4.460000000000001,"[65.94, 70.12]",9.196365002091898,0.011618422065230376,one-sample t (df=2),0.07157161084709761,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w32,CSI-Bench ResNet-18,Cross-env,61.29,50.9,10.39,"[57.49, 65.09]",11.762096660549435,0.007150767743746964,one-sample t (df=2),0.07150767743746964,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w32,CSI-Bench ResNet-18,Cross-user,65.41,52.07,13.339999999999996,"[64.29, 66.53]",51.3456839399307,0.0003790924214686714,one-sample t (df=2),0.017438251387558886,True
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w32,CSI-Bench ResNet-18,OOD3,64.91,55.51,9.399999999999999,"[63.27, 66.55]",24.668602410829457,0.001639238021510916,one-sample t (df=2),0.05409485470986023,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w32,CSI-Bench Transformer,Cross-device,68.03,57.8,10.230000000000004,"[65.94, 70.12]",21.093904477892405,0.002239881219156178,one-sample t (df=2),0.060476792917216804,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w32,CSI-Bench Transformer,Cross-env,61.29,47.17,14.119999999999997,"[57.49, 65.09]",15.984678041093165,0.003890914970092189,one-sample t (df=2),0.06587886460779774,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w32,CSI-Bench Transformer,Cross-user,65.41,46.67,18.739999999999995,"[64.29, 66.53]",72.13029363075722,0.0001921495675798121,one-sample t (df=2),0.009223179243830981,True
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w32,CSI-Bench Transformer,OOD3,64.91,50.55,14.36,"[63.27, 66.55]",37.68522666165011,0.0007033950820786156,one-sample t (df=2),0.029542593447301854,True
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w32,Graph (Sensors 2026),Cross-device,68.03,50.16,17.870000000000005,"[65.94, 70.12]",36.847318965780765,0.0007357135116916341,one-sample t (df=2),0.030164253979356997,True
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w32,Graph (Sensors 2026),Cross-env,61.29,44.08,17.21,"[57.49, 65.09]",19.48274143677149,0.002624144628281726,one-sample t (df=2),0.06587886460779774,False
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w32,Graph (Sensors 2026),Cross-user,65.41,52.19,13.219999999999999,"[64.29, 66.53]",50.88380372457901,0.0003860018162946889,one-sample t (df=2),0.017438251387558886,True
+A1 ours vs published (weighted_f1),weighted_f1,CNN_w32,Graph (Sensors 2026),OOD3,64.91,48.81,16.099999999999994,"[63.27, 66.55]",42.25154242705896,0.0005596933380863538,one-sample t (df=2),0.024626506875799568,True
+A1 ours vs published (acc),acc,CNN_w8_robust,CSI-Bench ViT,Cross-device,67.92,66.33,1.5900000000000034,"[63.03, 72.81]",1.3979496365657464,0.29699447250542776,one-sample t (df=2),1.0,False
+A1 ours vs published (acc),acc,CNN_w8_robust,CSI-Bench ViT,Cross-env,60.83,58.87,1.9600000000000009,"[56.26, 65.40]",1.8450106428451092,0.2063324520615485,one-sample t (df=2),1.0,False
+A1 ours vs published (acc),acc,CNN_w8_robust,CSI-Bench ViT,Cross-user,62.45,59.0,3.450000000000003,"[59.27, 65.63]",4.668418192275493,0.042949505033575086,one-sample t (df=2),0.8589901006715017,False
+A1 ours vs published (acc),acc,CNN_w8_robust,CSI-Bench ViT,OOD3,63.73,61.4,2.3299999999999983,"[60.10, 67.36]",2.764163275092795,0.10975059525590551,one-sample t (df=2),1.0,False
+A1 ours vs published (acc),acc,CNN_w8_robust,CSI-Bench ResNet-18,Cross-device,67.92,66.21,1.710000000000008,"[63.03, 72.81]",1.5034552695141086,0.27160583555351364,one-sample t (df=2),1.0,False
+A1 ours vs published (acc),acc,CNN_w8_robust,CSI-Bench ResNet-18,Cross-env,60.83,57.98,2.8500000000000014,"[56.26, 65.40]",2.6827960878104906,0.1153830660551664,one-sample t (df=2),1.0,False
+A1 ours vs published (acc),acc,CNN_w8_robust,CSI-Bench ResNet-18,Cross-user,62.45,59.24,3.210000000000001,"[59.27, 65.63]",4.343658665856326,0.04912851135478266,one-sample t (df=2),0.9334417157408705,False
+A1 ours vs published (acc),acc,CNN_w8_robust,CSI-Bench ResNet-18,OOD3,63.73,61.14,2.5899999999999963,"[60.10, 67.36]",3.0726106791804013,0.09160078501930136,one-sample t (df=2),1.0,False
+A1 ours vs published (acc),acc,CNN_w8_robust,CSI-Bench Transformer,Cross-device,67.92,61.82,6.100000000000001,"[63.03, 72.81]",5.3632030082082,0.03305179296969269,one-sample t (df=2),0.6940876523635465,False
+A1 ours vs published (acc),acc,CNN_w8_robust,CSI-Bench Transformer,Cross-env,60.83,54.92,5.909999999999997,"[56.26, 65.40]",5.56327188735438,0.03082408108549985,one-sample t (df=2),0.6781297838809967,False
+A1 ours vs published (acc),acc,CNN_w8_robust,CSI-Bench Transformer,Cross-user,62.45,54.72,7.730000000000004,"[59.27, 65.63]",10.459963080083927,0.009016436333399684,one-sample t (df=2),0.2704930900019905,False
+A1 ours vs published (acc),acc,CNN_w8_robust,CSI-Bench Transformer,OOD3,63.73,57.15,6.579999999999998,"[60.10, 67.36]",7.806091995755623,0.016017674415043964,one-sample t (df=2),0.44849488362123097,False
+A1 ours vs published (acc),acc,CNN_w8,CSI-Bench ViT,Cross-device,65.66,66.33,-0.6700000000000017,"[63.20, 68.12]",-1.1721960010819705,0.3618468769100307,one-sample t (df=2),1.0,False
+A1 ours vs published (acc),acc,CNN_w8,CSI-Bench ViT,Cross-env,62.01,58.87,3.1400000000000006,"[57.24, 66.78]",2.832624758211602,0.10530779944626079,one-sample t (df=2),1.0,False
+A1 ours vs published (acc),acc,CNN_w8,CSI-Bench ViT,Cross-user,60.35,59.0,1.3500000000000014,"[58.44, 62.26]",3.036712454828554,0.09348323006597702,one-sample t (df=2),1.0,False
+A1 ours vs published (acc),acc,CNN_w8,CSI-Bench ViT,OOD3,62.67,61.4,1.2700000000000031,"[60.76, 64.58]",2.856759124172051,0.10380226089102826,one-sample t (df=2),1.0,False
+A1 ours vs published (acc),acc,CNN_w8,CSI-Bench ResNet-18,Cross-device,65.66,66.21,-0.5499999999999972,"[63.20, 68.12]",-0.9622504486493714,0.43745604953699,one-sample t (df=2),1.0,False
+A1 ours vs published (acc),acc,CNN_w8,CSI-Bench ResNet-18,Cross-env,62.01,57.98,4.030000000000001,"[57.24, 66.78]",3.635502476303426,0.06803058132107742,one-sample t (df=2),1.0,False
+A1 ours vs published (acc),acc,CNN_w8,CSI-Bench ResNet-18,Cross-user,60.35,59.24,1.1099999999999994,"[58.44, 62.26]",2.4968524628590294,0.12987775692849116,one-sample t (df=2),1.0,False
+A1 ours vs published (acc),acc,CNN_w8,CSI-Bench ResNet-18,OOD3,62.67,61.14,1.5300000000000011,"[60.76, 64.58]",3.441607448805694,0.07504595301401282,one-sample t (df=2),1.0,False
+A1 ours vs published (acc),acc,CNN_w8,CSI-Bench Transformer,Cross-device,65.66,61.82,3.8399999999999963,"[63.20, 68.12]",6.718257677842912,0.021445620677893375,one-sample t (df=2),0.5789611323397552,False
+A1 ours vs published (acc),acc,CNN_w8,CSI-Bench Transformer,Cross-env,62.01,54.92,7.089999999999996,"[57.24, 66.78]",6.39595845086632,0.023583616210476884,one-sample t (df=2),0.5895904052619221,False
+A1 ours vs published (acc),acc,CNN_w8,CSI-Bench Transformer,Cross-user,60.35,54.72,5.630000000000003,"[58.44, 62.26]",12.664215644951666,0.006177384506492646,one-sample t (df=2),0.2038536887142573,False
+A1 ours vs published (acc),acc,CNN_w8,CSI-Bench Transformer,OOD3,62.67,57.15,5.520000000000003,"[60.76, 64.58]",12.416779815298971,0.006423646835811303,one-sample t (df=2),0.2055566987459617,False
+A1 ours vs published (acc),acc,CNN_w32,CSI-Bench ViT,Cross-device,67.94,66.33,1.6099999999999994,"[65.23, 70.65]",2.5583502753999,0.12481472042890468,one-sample t (df=2),1.0,False
+A1 ours vs published (acc),acc,CNN_w32,CSI-Bench ViT,Cross-env,63.63,58.87,4.760000000000005,"[57.69, 69.57]",3.449607466120445,0.07473628009579947,one-sample t (df=2),1.0,False
+A1 ours vs published (acc),acc,CNN_w32,CSI-Bench ViT,Cross-user,66.29,59.0,7.290000000000006,"[64.43, 68.15]",16.8355338495695,0.0035095807211682297,one-sample t (df=2),0.12283532524088804,False
+A1 ours vs published (acc),acc,CNN_w32,CSI-Bench ViT,OOD3,65.95,61.4,4.550000000000004,"[62.87, 69.03]",6.3555090116438695,0.02387406668186579,one-sample t (df=2),0.5895904052619221,False
+A1 ours vs published (acc),acc,CNN_w32,CSI-Bench ResNet-18,Cross-device,67.94,66.21,1.730000000000004,"[65.23, 70.65]",2.749034767976297,0.11076801905968012,one-sample t (df=2),1.0,False
+A1 ours vs published (acc),acc,CNN_w32,CSI-Bench ResNet-18,Cross-env,63.63,57.98,5.650000000000006,"[57.69, 69.57]",4.0945970973908645,0.05478959042790078,one-sample t (df=2),0.9862126277022141,False
+A1 ours vs published (acc),acc,CNN_w32,CSI-Bench ResNet-18,Cross-user,66.29,59.24,7.050000000000004,"[64.43, 68.15]",16.281277591147454,0.003751232367569829,one-sample t (df=2),0.12754190049737418,False
+A1 ours vs published (acc),acc,CNN_w32,CSI-Bench ResNet-18,OOD3,65.95,61.14,4.810000000000002,"[62.87, 69.03]",6.7186809551663735,0.021443004901472416,one-sample t (df=2),0.5789611323397552,False
+A1 ours vs published (acc),acc,CNN_w32,CSI-Bench Transformer,Cross-device,67.94,61.82,6.119999999999997,"[65.23, 70.65]",9.724909121395893,0.010408942193944812,one-sample t (df=2),0.30185932362439954,False
+A1 ours vs published (acc),acc,CNN_w32,CSI-Bench Transformer,Cross-env,63.63,54.92,8.71,"[57.69, 69.57]",6.312201897039716,0.02419095117323724,one-sample t (df=2),0.5895904052619221,False
+A1 ours vs published (acc),acc,CNN_w32,CSI-Bench Transformer,Cross-user,66.29,54.72,11.570000000000007,"[64.43, 68.15]",26.719770458095894,0.0013977299508136634,one-sample t (df=2),0.050318278229291885,False
+A1 ours vs published (acc),acc,CNN_w32,CSI-Bench Transformer,OOD3,65.95,57.15,8.800000000000004,"[62.87, 69.03]",12.291973473069456,0.006553467825711013,one-sample t (df=2),0.2055566987459617,False
+A2 sc_z vs global_z (weighted_f1),weighted_f1,ResNet18|sc_z,ResNet18|global_z,Cross-device,63.79,35.45,28.339999999999996,,77.61228639848203,7.088549202010765e-07,Welch t,9.73513586331483e-06,True
+A2 sc_z vs global_z (weighted_f1),weighted_f1,ResNet18|sc_z,ResNet18|global_z,Cross-env,57.7,35.98,21.720000000000006,,46.611874789092184,5.1463996417448785e-06,Welch t,5.661039605919366e-05,True
+A2 sc_z vs global_z (weighted_f1),weighted_f1,ResNet18|sc_z,ResNet18|global_z,Cross-user,62.6,42.11,20.490000000000002,,17.628021388225967,0.0019807020699244213,Welch t,0.01782631862931979,True
+A2 sc_z vs global_z (weighted_f1),weighted_f1,ResNet18|sc_z,ResNet18|global_z,OOD3,61.36,37.85,23.509999999999998,,65.42345091622981,1.8433903674199423e-05,Welch t,0.00018433903674199424,True
+A2 sc_z vs global_z (weighted_f1),weighted_f1,ResNet18|sc_z,ResNet18|global_z,ID,87.7,98.17,-10.469999999999999,,-48.99446564902588,1.8126481872665191e-06,Welch t,2.1751778247198228e-05,True
+A2 sc_z vs global_z (weighted_f1),weighted_f1,Transformer|sc_z,Transformer|global_z,Cross-device,50.84,39.56,11.280000000000001,,6.44985756584947,0.021780921992965024,Welch t,0.040416691683002035,True
+A2 sc_z vs global_z (weighted_f1),weighted_f1,Transformer|sc_z,Transformer|global_z,Cross-env,47.57,37.45,10.119999999999997,,12.234875572230631,0.0057935267241740595,Welch t,0.03515418471006431,True
+A2 sc_z vs global_z (weighted_f1),weighted_f1,Transformer|sc_z,Transformer|global_z,Cross-user,49.72,44.83,4.890000000000001,,6.348864908974671,0.00394153463587639,Welch t,0.03153227708701112,True
+A2 sc_z vs global_z (weighted_f1),weighted_f1,Transformer|sc_z,Transformer|global_z,OOD3,49.38,40.62,8.760000000000005,,13.61402214281585,0.0050220263871520445,Welch t,0.03515418471006431,True
+A2 sc_z vs global_z (weighted_f1),weighted_f1,Transformer|sc_z,Transformer|global_z,ID,76.15,93.72,-17.569999999999993,,-81.27526272461857,6.953668473796307e-07,Welch t,9.73513586331483e-06,True
+A2 sc_z vs global_z (weighted_f1),weighted_f1,ViT|sc_z,ViT|global_z,Cross-device,58.28,42.87,15.410000000000004,,8.304492655033325,0.013472230561000678,Welch t,0.040416691683002035,True
+A2 sc_z vs global_z (weighted_f1),weighted_f1,ViT|sc_z,ViT|global_z,Cross-env,53.15,37.43,15.719999999999999,,9.711354229817783,0.007008035249876138,Welch t,0.03515418471006431,True
+A2 sc_z vs global_z (weighted_f1),weighted_f1,ViT|sc_z,ViT|global_z,Cross-user,56.16,48.85,7.309999999999995,,6.442091558422257,0.018426165425073943,Welch t,0.040416691683002035,True
+A2 sc_z vs global_z (weighted_f1),weighted_f1,ViT|sc_z,ViT|global_z,OOD3,55.86,43.05,12.810000000000002,,10.507886462965924,0.008847930157963601,Welch t,0.035391720631854404,True
+A2 sc_z vs global_z (weighted_f1),weighted_f1,ViT|sc_z,ViT|global_z,ID,69.48,92.88,-23.39999999999999,,-68.06237807808854,3.5812964197231406e-07,Welch t,5.371944629584711e-06,True
+A2 sc_z vs global_z (macro_f1),macro_f1,ResNet18|sc_z,ResNet18|global_z,Cross-device,57.24,25.09,32.150000000000006,,40.83822616616257,0.00012363382159006315,Welch t,0.0014836058590807577,True
+A2 sc_z vs global_z (macro_f1),macro_f1,ResNet18|sc_z,ResNet18|global_z,Cross-env,45.0,21.66,23.34,,18.329340503569178,0.00022004560182748825,Welch t,0.0024205016201023707,True
+A2 sc_z vs global_z (macro_f1),macro_f1,ResNet18|sc_z,ResNet18|global_z,Cross-user,54.82,26.49,28.330000000000002,,15.117918269068978,0.0030910063838019775,Welch t,0.027819057454217797,True
+A2 sc_z vs global_z (macro_f1),macro_f1,ResNet18|sc_z,ResNet18|global_z,OOD3,52.35,24.41,27.94,,23.528612236961127,0.0010210853209071118,Welch t,0.010210853209071117,True
+A2 sc_z vs global_z (macro_f1),macro_f1,ResNet18|sc_z,ResNet18|global_z,ID,84.89,97.36,-12.469999999999999,,-37.93329562163134,2.0612819596284814e-05,Welch t,0.0002679666547517026,True
+A2 sc_z vs global_z (macro_f1),macro_f1,Transformer|sc_z,Transformer|global_z,Cross-device,41.38,29.67,11.71,,4.748901927154613,0.03859714540151602,Welch t,0.04401488415093824,True
+A2 sc_z vs global_z (macro_f1),macro_f1,Transformer|sc_z,Transformer|global_z,Cross-env,34.47,27.16,7.309999999999999,,8.931475130657537,0.007335814025156373,Welch t,0.04401488415093824,True
+A2 sc_z vs global_z (macro_f1),macro_f1,Transformer|sc_z,Transformer|global_z,Cross-user,38.63,29.32,9.310000000000002,,8.297520128814066,0.005096079515272571,Welch t,0.04076863612218057,True
+A2 sc_z vs global_z (macro_f1),macro_f1,Transformer|sc_z,Transformer|global_z,OOD3,38.16,28.72,9.439999999999998,,10.099482271853397,0.008969587972784774,Welch t,0.04401488415093824,True
+A2 sc_z vs global_z (macro_f1),macro_f1,Transformer|sc_z,Transformer|global_z,ID,70.59,91.4,-20.810000000000002,,-76.67196092940485,3.516822991656936e-07,Welch t,5.275234487485403e-06,True
+A2 sc_z vs global_z (macro_f1),macro_f1,ViT|sc_z,ViT|global_z,Cross-device,50.92,33.05,17.870000000000005,,10.137440102367774,0.00945631345539148,Welch t,0.04401488415093824,True
+A2 sc_z vs global_z (macro_f1),macro_f1,ViT|sc_z,ViT|global_z,Cross-env,41.95,22.57,19.380000000000003,,11.28851173893432,0.00515404005892719,Welch t,0.04076863612218057,True
+A2 sc_z vs global_z (macro_f1),macro_f1,ViT|sc_z,ViT|global_z,Cross-user,47.69,34.67,13.019999999999996,,6.787082700637833,0.02020916859567107,Welch t,0.04401488415093824,True
+A2 sc_z vs global_z (macro_f1),macro_f1,ViT|sc_z,ViT|global_z,OOD3,46.85,30.1,16.75,,11.134628533078045,0.0077323321872562085,Welch t,0.04401488415093824,True
+A2 sc_z vs global_z (macro_f1),macro_f1,ViT|sc_z,ViT|global_z,ID,63.17,90.5,-27.33,,-79.741115951636,1.0907380902062636e-06,Welch t,1.5270333262887692e-05,True
+A3 CNN_w8_robust vs strong+sc_z (weighted_f1),weighted_f1,CNN_w8_robust,ResNet18|sc_z,Cross-device,68.15,63.79,4.3600000000000065,,5.638612016784997,0.02148871916844834,Welch t,0.08595487667379335,False
+A3 CNN_w8_robust vs strong+sc_z (weighted_f1),weighted_f1,CNN_w8_robust,ResNet18|sc_z,Cross-env,59.8,57.7,2.0999999999999943,,3.2417857233791145,0.03544613936904799,Welch t,0.08595487667379335,False
+A3 CNN_w8_robust vs strong+sc_z (weighted_f1),weighted_f1,CNN_w8_robust,ResNet18|sc_z,Cross-user,62.47,62.6,-0.13000000000000256,,-0.21151963907087645,0.8465940233158301,Welch t,0.8465940233158301,False
+A3 CNN_w8_robust vs strong+sc_z (weighted_f1),weighted_f1,CNN_w8_robust,ResNet18|sc_z,OOD3,63.47,61.36,2.1099999999999994,,4.916736584619307,0.02433904046774392,Welch t,0.08595487667379335,False
+A3 CNN_w8_robust vs strong+sc_z (weighted_f1),weighted_f1,CNN_w8_robust,Transformer|sc_z,Cross-device,68.15,50.84,17.310000000000002,,22.474202775941016,0.001010919109226864,Welch t,0.009098271983041776,True
+A3 CNN_w8_robust vs strong+sc_z (weighted_f1),weighted_f1,CNN_w8_robust,Transformer|sc_z,Cross-env,59.8,47.57,12.229999999999997,,23.029061356087475,0.0012140481724982365,Welch t,0.009712385379985892,True
+A3 CNN_w8_robust vs strong+sc_z (weighted_f1),weighted_f1,CNN_w8_robust,Transformer|sc_z,Cross-user,62.47,49.72,12.75,,17.581608266307484,7.496628293925697e-05,Welch t,0.0008995953952710837,True
+A3 CNN_w8_robust vs strong+sc_z (weighted_f1),weighted_f1,CNN_w8_robust,Transformer|sc_z,OOD3,63.47,49.38,14.089999999999996,,34.513310475814976,0.0006630535567235386,Welch t,0.007293589123958924,True
+A3 CNN_w8_robust vs strong+sc_z (weighted_f1),weighted_f1,CNN_w8_robust,ViT|sc_z,Cross-device,68.15,58.28,9.870000000000005,,12.907751796467103,0.00396444196917826,Welch t,0.019822209845891302,True
+A3 CNN_w8_robust vs strong+sc_z (weighted_f1),weighted_f1,CNN_w8_robust,ViT|sc_z,Cross-env,59.8,53.15,6.649999999999999,,10.21105093241113,0.0007423821539354592,Welch t,0.007423821539354592,True
+A3 CNN_w8_robust vs strong+sc_z (weighted_f1),weighted_f1,CNN_w8_robust,ViT|sc_z,Cross-user,62.47,56.16,6.310000000000002,,10.430108267412445,0.002773802515748239,Welch t,0.01768655899786532,True
+A3 CNN_w8_robust vs strong+sc_z (weighted_f1),weighted_f1,CNN_w8_robust,ViT|sc_z,OOD3,63.47,55.86,7.609999999999999,,18.70808772519527,0.0025266512854093316,Welch t,0.01768655899786532,True

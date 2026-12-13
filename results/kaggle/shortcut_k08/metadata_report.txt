@@ -1,0 +1,30 @@
+samples.csv columns (21):
+  pool_index                     nunique   55684 | e.g. ['0', '27842', '55683']
+  id                             nunique   55684 | e.g. ['Human_U01_jumping_E01_EchoPlus_56_26001', 'Human_U02_wavinghand_E01_EchoShow_56_712034', 'Human_U06_running_E06_AppleHomePod_56_1910005']
+  file_path                      nunique   55684 | e.g. ['../../sub_Human_h5/user_U01/act_jumping/env_E01/device_EchoPlus/session_26001__freq56.h5', '../../sub_Human_h5/user_U02/act_wavinghand/env_E01/device_EchoShow/session_712034__freq56.h5', '../../sub_Human_h5/user_U06/act_running/env_E06/device_AppleHomePod/session_1910005__freq56.h5']
+  subject                        nunique       1 | e.g. ['Human', 'Human', 'Human']
+  user                           nunique       7 | e.g. ['U01', 'U02', 'U06']
+  activity                       nunique       5 | e.g. ['jumping', 'wavinghand', 'running']
+  distance                       nunique       3 | e.g. ['1.5', '1.5', '1.5']
+  num_sub                        nunique       2 | e.g. ['56', '56', '56']
+  c_freq                         nunique       2 | e.g. ['5G', '5G', '5G']
+  environment                    nunique       7 | e.g. ['E01', 'E01', 'E06']
+  device                         nunique      10 | e.g. ['EchoPlus', 'EchoShow', 'AppleHomePod']
+  session                        nunique   55684 | e.g. ['26001', '712034', '1910005']
+  is_multi_subject               nunique       1 | e.g. ['False', 'False', 'False']
+  label                          nunique       5 | e.g. ['jumping', 'wavinghand', 'running']
+  label_idx                      nunique       5 | e.g. ['0', '4', '1']
+  valid                          nunique       1 | e.g. ['True', 'True', 'True']
+  dom_user                       nunique       7 | e.g. ['U01', 'U02', 'U06']
+  dom_environment                nunique       7 | e.g. ['E01', 'E01', 'E06']
+  dom_device                     nunique      10 | e.g. ['EchoPlus', 'EchoShow', 'AppleHomePod']
+  orig_K                         nunique       1 | e.g. ['-1', '-1', '-1']
+  orig_T                         nunique       1 | e.g. ['-1', '-1', '-1']
+
+session-key candidates (name, nunique): [('_id_strip1', 591), ('_id_strip2', 591)]
+chosen: _id_strip1
+test_id samples whose _id_strip1 also occurs in train_id: 100.0%
+test_cross_device samples whose _id_strip1 occurs in train_id: 0.0%
+test_cross_env samples whose _id_strip1 occurs in train_id: 0.0%
+test_cross_user samples whose _id_strip1 occurs in train_id: 0.0%
+ID sessions: 341, samples per session median 74, single-label sessions 100.0%

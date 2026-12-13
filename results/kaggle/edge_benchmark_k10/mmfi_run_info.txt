@@ -1,0 +1,1 @@
+MM-Fi run pasted by user 2026-12-13; CPU Intel Xeon @ 2.20GHz family 6 model 79, 2 cores/4 threads, torch 2.11.0+cpu (same CPU model as the CSI-Bench run)

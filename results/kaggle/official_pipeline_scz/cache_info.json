@@ -1,0 +1,38 @@
+{
+ "task_dir": "/kaggle/input/datasets/guozhenjennzhu/csi-bench/Multitask/HumanActivityRecognition",
+ "n": 55684,
+ "label_to_idx": {
+  "jumping": 0,
+  "running": 1,
+  "seated-breathing": 2,
+  "walking": 3,
+  "wavinghand": 4
+ },
+ "time_slot": "A",
+ "transposed": false,
+ "raw_shape_counts": {
+  "(56, 500, 1)": 42019,
+  "(232, 500, 1)": 13665
+ },
+ "A_median": 500.0,
+ "B_median": 56.0,
+ "total": 2761672000,
+ "split_official_counts": {
+  "train_id": 21473,
+  "val_id": 4601,
+  "test_id": 4602,
+  "test_cross_device": 9631,
+  "test_cross_env": 6650,
+  "test_cross_user": 12109,
+  "test_cross_user_env": 18759
+ },
+ "split_used_counts": {
+  "train_id": 21473,
+  "val_id": 4601,
+  "test_id": 4602,
+  "test_cross_device": 9631,
+  "test_cross_env": 6650,
+  "test_cross_user": 12109,
+  "test_cross_user_env": 18759
+ }
+}

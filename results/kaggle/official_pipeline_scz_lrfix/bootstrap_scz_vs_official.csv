@@ -1,0 +1,7 @@
+arch,split,sc_z,official_z,diff,lo,hi,p_boot
+resnet18,test_id,85.18,98.96,-13.77,-14.94,-12.8,0.0
+resnet18,test_cross_device,61.3,31.0,30.29,29.04,31.53,0.0
+resnet18,test_cross_env,57.28,32.42,24.86,23.43,26.25,0.0
+resnet18,test_cross_user,59.07,42.47,16.6,15.75,17.55,0.0
+resnet18,test_cross_user_env,58.64,39.4,19.23,18.46,20.08,0.0
+resnet18,OOD3,59.21,35.3,23.9,23.25,24.6,0.0

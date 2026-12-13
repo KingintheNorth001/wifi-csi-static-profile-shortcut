@@ -1,0 +1,7 @@
+arch,metric,OOD3 global_z,OOD3 sc_z,Δ OOD3,Δ OOD4,Δ ID,Δ cross-env
+ResNet18,macro_f1,24.41,52.35,27.94,27.59,-12.47,23.33
+Transformer,macro_f1,28.72,38.16,9.44,9.13,-20.81,7.31
+ViT,macro_f1,30.1,46.85,16.75,16.33,-27.33,19.38
+ResNet18,weighted_f1,37.85,61.36,23.52,22.86,-10.47,21.72
+Transformer,weighted_f1,40.62,49.38,8.76,8.12,-17.56,10.12
+ViT,weighted_f1,43.05,55.86,12.81,12.14,-23.39,15.72

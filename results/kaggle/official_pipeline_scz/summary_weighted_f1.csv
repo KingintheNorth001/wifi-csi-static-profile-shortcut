@@ -1,0 +1,13 @@
+arch,transform,selection,test_id,test_cross_device,test_cross_env,test_cross_user,test_cross_user_env,OOD3,seeds
+resnet18,official_z,best_val_loss,94.06,36.09,30.95,41.56,38.76,36.20,1
+resnet18,official_z,official,94.06,36.09,30.95,41.56,38.76,36.20,1
+resnet18,sc_z,best_val_loss,64.47,54.93,51.55,58.82,56.61,55.10,1
+resnet18,sc_z,official,64.47,54.93,51.55,58.82,56.61,55.10,1
+transformer,official_z,best_val_loss,93.88,33.09,29.78,44.30,40.53,35.72,1
+transformer,official_z,official,93.88,33.09,29.78,44.30,40.53,35.72,1
+transformer,sc_z,best_val_loss,77.50,50.50,46.92,52.60,50.83,50.00,1
+transformer,sc_z,official,77.50,50.50,46.92,52.60,50.83,50.00,1
+vit,official_z,best_val_loss,96.06,33.89,34.65,44.12,41.00,37.55,1
+vit,official_z,official,95.71,37.10,35.09,45.04,41.83,39.08,1
+vit,sc_z,best_val_loss,63.68,52.96,48.81,53.80,52.21,51.86,1
+vit,sc_z,official,63.68,52.96,48.81,53.80,52.21,51.86,1

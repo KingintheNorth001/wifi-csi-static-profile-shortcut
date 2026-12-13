@@ -1,0 +1,13 @@
+dataset,feature,factor,groups,eps2
+MM-Fi,static profile,recording,1080,0.9422088268497647
+MM-Fi,static profile,subject,40,0.4947910335943597
+MM-Fi,static profile,room,4,0.23342185893192763
+MM-Fi,static profile,action,27,0.01665784731460627
+MM-Fi,static profile,action within subject,27,0.035472689592160066
+MM-Fi,static profile,action within room,27,0.022471938373365776
+MM-Fi,motion energy (log std),recording,1080,0.8872511034062088
+MM-Fi,motion energy (log std),subject,40,0.26986255691372635
+MM-Fi,motion energy (log std),room,4,0.12321030758756805
+MM-Fi,motion energy (log std),action,27,0.22155176643006652
+MM-Fi,motion energy (log std),action within subject,27,0.3054422639293872
+MM-Fi,motion energy (log std),action within room,27,0.2530953143809397

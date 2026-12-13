@@ -1,0 +1,5 @@
+arch,transform,selection,test_id,test_cross_device,test_cross_env,test_cross_user,test_cross_user_env,OOD3,seeds
+resnet18,official_z,best_val_loss,98.96,30.54,31.16,47.30,41.58,36.33,1
+resnet18,official_z,official,98.96,30.54,31.16,47.30,41.58,36.33,1
+resnet18,sc_z,best_val_loss,85.44,62.04,60.11,60.43,60.31,60.86,1
+resnet18,sc_z,official,85.44,62.04,60.11,60.43,60.31,60.86,1
