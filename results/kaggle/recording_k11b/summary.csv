@@ -1,0 +1,6 @@
+mode,arch,input,ID_wF1,ID_mF1,OOD3_wF1,seeds,swap_any_follow_profile,swap_same_context_follow_profile
+recording,CNN_w8,global_z,80.42,70.7,44.5,1,37.56,40.57
+recording,CNN_w8,sc_z,59.32,56.4,48.68,1,9.12,8.65
+recording,CNN_w8,static_only,67.99,54.08,34.96,1,,
+recording,ResNet18,global_z,78.04,67.4,36.79,1,42.23,44.26
+recording,ResNet18,sc_z,84.55,77.61,60.63,1,5.11,5.31

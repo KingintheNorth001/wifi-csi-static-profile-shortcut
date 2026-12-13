@@ -1,0 +1,6 @@
+D,groups,windows_per_group_median,groups_per_ID_condition_median,ID_conditions_with_3plus_groups,remainder_fill,first_remainder_0_or_1,profile_ratio_within_vs_between
+10,6205,10.0,8.0,336,1.0,1.0,0.397
+100,1745,36.0,2.0,113,1.0,1.0,0.414
+1000,1745,36.0,2.0,113,1.0,1.0,0.42
+10000,724,72.0,1.0,0,0.273,0.242,0.642
+100000,605,74.0,1.0,0,0.111,0.028,0.668

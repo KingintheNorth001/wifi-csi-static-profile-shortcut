@@ -1,0 +1,18 @@
+windows 55684 | conditions 591 (ID 341) | session numbers: min 1000 max 2423035 | unique 55684
+examples: [('Human_U01_jumping_E01_EchoPlus_56', np.int64(26001)), ('Human_U01_jumping_E01_EchoPlus_56', np.int64(26002)), ('Human_U01_jumping_E01_EchoPlus_56', np.int64(26004))]
+
+consecutive session numbers within a condition: 53939 pairs
+boundary ratio |last frame(n) - first frame(n+1)| / same for random same-condition windows: 0.534   (<< 1 = consecutive numbers are consecutive pieces of one stream)
+
+     D  groups  windows_per_group_median  groups_per_ID_condition_median  ID_conditions_with_3plus_groups  remainder_fill  first_remainder_0_or_1  profile_ratio_within_vs_between
+    10    6205                      10.0                             8.0                              336           1.000                   1.000                            0.397
+   100    1745                      36.0                             2.0                              113           1.000                   1.000                            0.414
+  1000    1745                      36.0                             2.0                              113           1.000                   1.000                            0.420
+ 10000     724                      72.0                             1.0                                0           0.273                   0.242                            0.642
+100000     605                      74.0                             1.0                                0           0.111                   0.028                            0.668
+
+chosen divisor D = 10
+recordings: 6205 (ID 3411); test_id windows whose recording also occurs in train_id: 99.7%
+test_cross_device windows whose recording occurs in train_id: 0.0%
+test_cross_env windows whose recording occurs in train_id: 0.0%
+test_cross_user windows whose recording occurs in train_id: 0.0%

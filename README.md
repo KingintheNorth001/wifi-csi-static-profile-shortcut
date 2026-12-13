@@ -16,7 +16,7 @@ x_scz = (x - x.mean(dim=-1, keepdim=True)) / (x.std(dim=-1, keepdim=True) + eps)
 | Folder | What it holds |
 |---|---|
 | `csibench/` | CSI-Bench pool builder and training scripts (`c03`, `c06`, `c17`, `c19`, `c21`), one Kaggle cell each |
-| `kaggle/` | Self-contained Kaggle cells `k01`–`k10` that produce the CSI-Bench results |
+| `kaggle/` | Self-contained Kaggle cells `k01`–`k11` that produce the CSI-Bench results |
 | `mmfi/` | MM-Fi cache builder, data layer, experiment queue, experiments and analyses |
 | `analysis/` | Statistics and the paper figures |
 | `results/` | Result tables behind the paper (`kaggle/` = CSI-Bench, `mmfi/` = MM-Fi), enough to redraw the figures |
@@ -60,6 +60,7 @@ Folders can be moved with the environment variables `MMFI_CACHE`, `MMFI_INDEX` a
 | 3.1 Static-profile-only control | `kaggle/k06_input_ablation.py` (CSI-Bench); `mmfi/experiments/c19_dg_baselines.py`, input `static_only` (MM-Fi) |
 | 3.2 Profile-swap test | `kaggle/k08_shortcut_causal.py`; `mmfi/analysis/profile_swap_mmfi.py` |
 | 3.3–3.5 Held-out conditions, variance decomposition, leaderboard | `kaggle/k09_profile_leaderboard.py`; `mmfi/analysis/profile_variance.py` |
+| 3.3 Recording key, 10-window block and recording-disjoint splits | `kaggle/k11_recording_split.py` (first run `results/kaggle/recording_k11`: window, block, condition splits; current settings = k11b, `results/kaggle/recording_k11b`: whole recordings held out) |
 | 6.1 Comparison with published results | `kaggle/k01_split_check.py`, `kaggle/k02_rescore_metrics.py` |
 | 6.2 sc_z on ResNet-18, ViT, Transformer | `kaggle/k03_scz_strong_baselines.py` |
 | 6.3 sc_z inside the official CSI-Bench code | `kaggle/k05_official_pipeline_scz.py` |
