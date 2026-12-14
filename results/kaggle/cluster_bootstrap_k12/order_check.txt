@@ -1,0 +1,5 @@
+preds root: /kaggle/input/csi-har-preds
+k06: labels match pool split order = True; official json order = True
+k07: labels match pool split order = True; official json order = True
+k05: labels match pool split order = True; official json order = True
+k05_lrfix: labels match pool split order = True; official json order = True
