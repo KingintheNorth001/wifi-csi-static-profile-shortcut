@@ -7,3 +7,8 @@ runs/
 *.npy
 *.dat
 .ipynb_checkpoints/
+
+# paper drafts stay local
+*.docx
+paper/
+draft_export*

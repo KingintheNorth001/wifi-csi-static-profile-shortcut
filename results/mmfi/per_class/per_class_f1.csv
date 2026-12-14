@@ -1,0 +1,811 @@
+role,model,cls,f1_mean,f1_std,n_seq_per_seed
+t1 same recording,CNN_w8 global_z,A01 stretching_relaxing,15.035035035035037,7.844757414832931,23
+t1 same recording,CNN_w8 global_z,A02 chest_expansion_h,50.66425120772947,3.2220583507135485,23
+t1 same recording,CNN_w8 global_z,A03 chest_expansion_v,52.41525769827657,4.948130121827153,24
+t1 same recording,CNN_w8 global_z,A04 twist_left,43.643137180866795,1.1810470073597175,23
+t1 same recording,CNN_w8 global_z,A05 twist_right,38.60684986940367,7.323379986843876,23
+t1 same recording,CNN_w8 global_z,A06 mark_time,52.11184090494436,8.024962566059344,25
+t1 same recording,CNN_w8 global_z,A07 limb_extension_left,39.89264123410465,7.710169278083848,23
+t1 same recording,CNN_w8 global_z,A08 limb_extension_right,52.456002101392166,8.773744855790746,23
+t1 same recording,CNN_w8 global_z,A09 lunge_toward_left_front,66.77155710769155,3.538763970155782,22
+t1 same recording,CNN_w8 global_z,A10 lunge_toward_right_front,49.25335988053758,0.6542279456493241,25
+t1 same recording,CNN_w8 global_z,A11 limb_extension_both,60.052020808323334,13.097457740816507,24
+t1 same recording,CNN_w8 global_z,A12 squat,39.84345511254148,2.854313043258345,23
+t1 same recording,CNN_w8 global_z,A13 raising_left_hand,41.619644723092996,12.229576323641838,23
+t1 same recording,CNN_w8 global_z,A14 raising_right_hand,27.450980392156865,8.9854425391291,23
+t1 same recording,CNN_w8 global_z,A15 lunge_toward_left_side,41.000807102502016,3.5857319519066193,22
+t1 same recording,CNN_w8 global_z,A16 lunge_toward_right_side,41.95677517711416,6.001901643866737,22
+t1 same recording,CNN_w8 global_z,A17 waving_left_hand,49.59148668043547,6.187811130937189,26
+t1 same recording,CNN_w8 global_z,A18 waving_right_hand,45.20742901871487,7.917056353934111,24
+t1 same recording,CNN_w8 global_z,A19 picking_up_things,28.87112887112887,1.7674131881073079,24
+t1 same recording,CNN_w8 global_z,A20 throwing_toward_left,33.29725829725829,12.454981306583262,24
+t1 same recording,CNN_w8 global_z,A21 throwing_toward_right,20.360441994512826,14.144702422175676,25
+t1 same recording,CNN_w8 global_z,A22 kicking_toward_left,11.974380395433025,2.022917362702757,24
+t1 same recording,CNN_w8 global_z,A23 kicking_toward_right,27.692307692307693,7.743419933611026,24
+t1 same recording,CNN_w8 global_z,A24 body_extension_left,40.57895498624982,5.574777374140583,24
+t1 same recording,CNN_w8 global_z,A25 body_extension_right,34.83622882005087,11.352390400509181,24
+t1 same recording,CNN_w8 global_z,A26 jumping_up,61.024376038508315,4.937856727492872,23
+t1 same recording,CNN_w8 global_z,A27 bowing,45.34613845538215,4.728449535597365,23
+t1 unseen recording,CNN_w8 global_z,A01 stretching_relaxing,11.111111111111109,19.245008972987524,7
+t1 unseen recording,CNN_w8 global_z,A02 chest_expansion_h,10.0,8.819171036881967,7
+t1 unseen recording,CNN_w8 global_z,A03 chest_expansion_v,10.256410256410257,17.7646236673731,6
+t1 unseen recording,CNN_w8 global_z,A04 twist_left,17.77777777777778,30.792014356780044,7
+t1 unseen recording,CNN_w8 global_z,A05 twist_right,12.727272727272728,11.059568236905854,7
+t1 unseen recording,CNN_w8 global_z,A06 mark_time,19.82905982905983,9.529818710951353,5
+t1 unseen recording,CNN_w8 global_z,A07 limb_extension_left,0.0,0.0,7
+t1 unseen recording,CNN_w8 global_z,A08 limb_extension_right,9.259259259259258,8.486251286955259,7
+t1 unseen recording,CNN_w8 global_z,A09 lunge_toward_left_front,18.58974358974359,5.551444896054093,8
+t1 unseen recording,CNN_w8 global_z,A10 lunge_toward_right_front,18.181818181818183,18.181818181818183,5
+t1 unseen recording,CNN_w8 global_z,A11 limb_extension_both,12.777777777777779,12.509255832441891,6
+t1 unseen recording,CNN_w8 global_z,A12 squat,5.5555555555555545,9.622504486493762,7
+t1 unseen recording,CNN_w8 global_z,A13 raising_left_hand,4.444444444444445,7.698003589195011,7
+t1 unseen recording,CNN_w8 global_z,A14 raising_right_hand,4.444444444444445,7.698003589195011,7
+t1 unseen recording,CNN_w8 global_z,A15 lunge_toward_left_side,37.89473684210526,15.894388284780524,8
+t1 unseen recording,CNN_w8 global_z,A16 lunge_toward_right_side,28.77492877492877,5.817828449191491,8
+t1 unseen recording,CNN_w8 global_z,A17 waving_left_hand,20.0,20.0,4
+t1 unseen recording,CNN_w8 global_z,A18 waving_right_hand,4.444444444444445,7.698003589195011,6
+t1 unseen recording,CNN_w8 global_z,A19 picking_up_things,27.933177933177934,10.150125643434084,6
+t1 unseen recording,CNN_w8 global_z,A20 throwing_toward_left,17.855477855477854,2.3249338256021788,6
+t1 unseen recording,CNN_w8 global_z,A21 throwing_toward_right,0.0,0.0,5
+t1 unseen recording,CNN_w8 global_z,A22 kicking_toward_left,12.971342383107087,11.94890034409554,6
+t1 unseen recording,CNN_w8 global_z,A23 kicking_toward_right,5.5555555555555545,9.622504486493762,6
+t1 unseen recording,CNN_w8 global_z,A24 body_extension_left,10.256410256410257,8.88231183368655,6
+t1 unseen recording,CNN_w8 global_z,A25 body_extension_right,8.333333333333334,14.433756729740644,6
+t1 unseen recording,CNN_w8 global_z,A26 jumping_up,49.885408708938115,6.336114374253311,7
+t1 unseen recording,CNN_w8 global_z,A27 bowing,28.66910866910867,2.0530255977517657,7
+t1 unseen room,CNN_w8 global_z,A01 stretching_relaxing,3.508771929824561,6.077371254627638,10
+t1 unseen room,CNN_w8 global_z,A02 chest_expansion_h,15.39135194307608,3.1747541628401437,10
+t1 unseen room,CNN_w8 global_z,A03 chest_expansion_v,18.928947923255325,6.3345954608034925,10
+t1 unseen room,CNN_w8 global_z,A04 twist_left,9.523809523809524,8.247860988423225,10
+t1 unseen room,CNN_w8 global_z,A05 twist_right,3.508771929824561,6.077371254627638,10
+t1 unseen room,CNN_w8 global_z,A06 mark_time,18.553262455701482,6.149641548465221,10
+t1 unseen room,CNN_w8 global_z,A07 limb_extension_left,4.166666666666667,7.216878364870322,10
+t1 unseen room,CNN_w8 global_z,A08 limb_extension_right,4.166666666666667,7.216878364870322,10
+t1 unseen room,CNN_w8 global_z,A09 lunge_toward_left_front,31.003663003663004,13.132881166191789,10
+t1 unseen room,CNN_w8 global_z,A10 lunge_toward_right_front,5.128205128205129,8.88231183368655,10
+t1 unseen room,CNN_w8 global_z,A11 limb_extension_both,6.060606060606061,10.49727762162956,10
+t1 unseen room,CNN_w8 global_z,A12 squat,8.764367816091953,7.617652955064116,10
+t1 unseen room,CNN_w8 global_z,A13 raising_left_hand,11.875,10.51412740078795,10
+t1 unseen room,CNN_w8 global_z,A14 raising_right_hand,4.761904761904762,8.247860988423223,10
+t1 unseen room,CNN_w8 global_z,A15 lunge_toward_left_side,6.060606060606061,10.49727762162956,10
+t1 unseen room,CNN_w8 global_z,A16 lunge_toward_right_side,26.255835667600376,2.5459909568110946,10
+t1 unseen room,CNN_w8 global_z,A17 waving_left_hand,8.302808302808304,7.764646200529742,10
+t1 unseen room,CNN_w8 global_z,A18 waving_right_hand,11.616161616161614,5.8093130543724865,10
+t1 unseen room,CNN_w8 global_z,A19 picking_up_things,0.0,0.0,10
+t1 unseen room,CNN_w8 global_z,A20 throwing_toward_left,0.0,0.0,10
+t1 unseen room,CNN_w8 global_z,A21 throwing_toward_right,0.0,0.0,10
+t1 unseen room,CNN_w8 global_z,A22 kicking_toward_left,0.0,0.0,10
+t1 unseen room,CNN_w8 global_z,A23 kicking_toward_right,0.0,0.0,10
+t1 unseen room,CNN_w8 global_z,A24 body_extension_left,29.0448343079922,5.973315183643103,10
+t1 unseen room,CNN_w8 global_z,A25 body_extension_right,0.0,0.0,10
+t1 unseen room,CNN_w8 global_z,A26 jumping_up,25.526315789473685,5.807388550187871,10
+t1 unseen room,CNN_w8 global_z,A27 bowing,0.0,0.0,10
+t1 same recording,CNN_w8 sc_z,A01 stretching_relaxing,33.093818326376464,9.03697045326563,23
+t1 same recording,CNN_w8 sc_z,A02 chest_expansion_h,30.111751095357658,8.080908934145874,23
+t1 same recording,CNN_w8 sc_z,A03 chest_expansion_v,28.61952861952862,7.913245895285865,24
+t1 same recording,CNN_w8 sc_z,A04 twist_left,25.611215848220965,7.751869961394304,23
+t1 same recording,CNN_w8 sc_z,A05 twist_right,12.143590656152801,3.7398193017931076,23
+t1 same recording,CNN_w8 sc_z,A06 mark_time,35.51302498670919,0.7366510611669911,25
+t1 same recording,CNN_w8 sc_z,A07 limb_extension_left,22.949735449735453,10.256868273055236,23
+t1 same recording,CNN_w8 sc_z,A08 limb_extension_right,20.71790151863783,1.6836534556393037,23
+t1 same recording,CNN_w8 sc_z,A09 lunge_toward_left_front,42.212811722793575,11.036665157593566,22
+t1 same recording,CNN_w8 sc_z,A10 lunge_toward_right_front,22.30109435078379,5.235388180224901,25
+t1 same recording,CNN_w8 sc_z,A11 limb_extension_both,25.418060200668894,9.716280298551135,24
+t1 same recording,CNN_w8 sc_z,A12 squat,9.563665047536015,2.7127584590031826,23
+t1 same recording,CNN_w8 sc_z,A13 raising_left_hand,4.619673436877737,4.029196294684743,23
+t1 same recording,CNN_w8 sc_z,A14 raising_right_hand,18.685849858536645,8.092356154405488,23
+t1 same recording,CNN_w8 sc_z,A15 lunge_toward_left_side,23.055555555555554,5.739993977714396,22
+t1 same recording,CNN_w8 sc_z,A16 lunge_toward_right_side,32.280319535221494,5.361351379477382,22
+t1 same recording,CNN_w8 sc_z,A17 waving_left_hand,20.287490287490286,7.518714173631627,26
+t1 same recording,CNN_w8 sc_z,A18 waving_right_hand,24.484126984126988,11.055629621784965,24
+t1 same recording,CNN_w8 sc_z,A19 picking_up_things,26.240179573512904,22.601631347438207,24
+t1 same recording,CNN_w8 sc_z,A20 throwing_toward_left,24.9150724119435,4.348200978056482,24
+t1 same recording,CNN_w8 sc_z,A21 throwing_toward_right,18.773318773318774,7.974427852387628,25
+t1 same recording,CNN_w8 sc_z,A22 kicking_toward_left,6.754385964912281,7.610375869032973,24
+t1 same recording,CNN_w8 sc_z,A23 kicking_toward_right,11.331331331331333,4.7785820971153035,24
+t1 same recording,CNN_w8 sc_z,A24 body_extension_left,14.391534391534393,3.3345928585372984,24
+t1 same recording,CNN_w8 sc_z,A25 body_extension_right,27.7719298245614,3.7202497955230864,24
+t1 same recording,CNN_w8 sc_z,A26 jumping_up,65.20947176684881,2.523935603014752,23
+t1 same recording,CNN_w8 sc_z,A27 bowing,17.772692601067888,16.158804133998263,23
+t1 unseen recording,CNN_w8 sc_z,A01 stretching_relaxing,57.070707070707066,8.615516216783824,7
+t1 unseen recording,CNN_w8 sc_z,A02 chest_expansion_h,43.30532212885154,3.5506894963564855,7
+t1 unseen recording,CNN_w8 sc_z,A03 chest_expansion_v,15.757575757575756,14.122642663916416,6
+t1 unseen recording,CNN_w8 sc_z,A04 twist_left,42.32064232064232,5.229240244039251,7
+t1 unseen recording,CNN_w8 sc_z,A05 twist_right,9.259259259259258,8.486251286955259,7
+t1 unseen recording,CNN_w8 sc_z,A06 mark_time,36.08974358974359,4.77424261060652,5
+t1 unseen recording,CNN_w8 sc_z,A07 limb_extension_left,8.695652173913043,15.06131137016415,7
+t1 unseen recording,CNN_w8 sc_z,A08 limb_extension_right,0.0,0.0,7
+t1 unseen recording,CNN_w8 sc_z,A09 lunge_toward_left_front,17.6459860670387,8.479605878740625,8
+t1 unseen recording,CNN_w8 sc_z,A10 lunge_toward_right_front,4.761904761904762,8.247860988423223,5
+t1 unseen recording,CNN_w8 sc_z,A11 limb_extension_both,36.666666666666664,21.858128414340005,6
+t1 unseen recording,CNN_w8 sc_z,A12 squat,5.128205128205129,8.88231183368655,7
+t1 unseen recording,CNN_w8 sc_z,A13 raising_left_hand,14.814814814814815,12.830005981991684,7
+t1 unseen recording,CNN_w8 sc_z,A14 raising_right_hand,11.616161616161614,10.088375937089989,7
+t1 unseen recording,CNN_w8 sc_z,A15 lunge_toward_left_side,37.646198830409354,4.387792017093251,8
+t1 unseen recording,CNN_w8 sc_z,A16 lunge_toward_right_side,22.431077694235587,19.535613394575552,8
+t1 unseen recording,CNN_w8 sc_z,A17 waving_left_hand,26.695526695526695,7.747990625488481,4
+t1 unseen recording,CNN_w8 sc_z,A18 waving_right_hand,14.285714285714285,24.743582965269674,6
+t1 unseen recording,CNN_w8 sc_z,A19 picking_up_things,27.86195286195286,7.492528219351405,6
+t1 unseen recording,CNN_w8 sc_z,A20 throwing_toward_left,9.259259259259258,8.486251286955259,6
+t1 unseen recording,CNN_w8 sc_z,A21 throwing_toward_right,16.19047619047619,14.661718398419668,5
+t1 unseen recording,CNN_w8 sc_z,A22 kicking_toward_left,31.11111111111111,10.18350154434631,6
+t1 unseen recording,CNN_w8 sc_z,A23 kicking_toward_right,15.584415584415586,14.461725617740315,6
+t1 unseen recording,CNN_w8 sc_z,A24 body_extension_left,10.256410256410257,8.88231183368655,6
+t1 unseen recording,CNN_w8 sc_z,A25 body_extension_right,16.06060606060606,2.4804099308704393,6
+t1 unseen recording,CNN_w8 sc_z,A26 jumping_up,46.01476954418131,11.55809905020562,7
+t1 unseen recording,CNN_w8 sc_z,A27 bowing,29.29292929292929,27.49627795720444,7
+t1 unseen room,CNN_w8 sc_z,A01 stretching_relaxing,13.858363858363859,3.8081734246033436,10
+t1 unseen room,CNN_w8 sc_z,A02 chest_expansion_h,42.78195488721804,8.795064373238763,10
+t1 unseen room,CNN_w8 sc_z,A03 chest_expansion_v,29.948400412796698,8.81572265219205,10
+t1 unseen room,CNN_w8 sc_z,A04 twist_left,12.065142065142064,2.903193221567131,10
+t1 unseen room,CNN_w8 sc_z,A05 twist_right,9.429280397022332,8.259710658607066,10
+t1 unseen room,CNN_w8 sc_z,A06 mark_time,14.147435897435898,5.756920627252148,10
+t1 unseen room,CNN_w8 sc_z,A07 limb_extension_left,18.412698412698415,15.974280159249682,10
+t1 unseen room,CNN_w8 sc_z,A08 limb_extension_right,22.222222222222218,9.622504486493762,10
+t1 unseen room,CNN_w8 sc_z,A09 lunge_toward_left_front,14.14141414141414,12.616157572522017,10
+t1 unseen room,CNN_w8 sc_z,A10 lunge_toward_right_front,0.0,0.0,10
+t1 unseen room,CNN_w8 sc_z,A11 limb_extension_both,43.084707646176916,5.398700208112314,10
+t1 unseen room,CNN_w8 sc_z,A12 squat,3.9215686274509802,6.7923561081132435,10
+t1 unseen room,CNN_w8 sc_z,A13 raising_left_hand,8.88888888888889,15.396007178390022,10
+t1 unseen room,CNN_w8 sc_z,A14 raising_right_hand,4.444444444444445,7.698003589195011,10
+t1 unseen room,CNN_w8 sc_z,A15 lunge_toward_left_side,5.5555555555555545,9.622504486493762,10
+t1 unseen room,CNN_w8 sc_z,A16 lunge_toward_right_side,38.52495974235105,6.244277332165612,10
+t1 unseen room,CNN_w8 sc_z,A17 waving_left_hand,3.508771929824561,6.077371254627638,10
+t1 unseen room,CNN_w8 sc_z,A18 waving_right_hand,28.373015873015873,12.376563629960868,10
+t1 unseen room,CNN_w8 sc_z,A19 picking_up_things,6.757020757020757,1.474263793862311,10
+t1 unseen room,CNN_w8 sc_z,A20 throwing_toward_left,6.666666666666667,11.547005383792515,10
+t1 unseen room,CNN_w8 sc_z,A21 throwing_toward_right,0.0,0.0,10
+t1 unseen room,CNN_w8 sc_z,A22 kicking_toward_left,12.444444444444445,12.024666007527717,10
+t1 unseen room,CNN_w8 sc_z,A23 kicking_toward_right,8.333333333333334,7.216878364870323,10
+t1 unseen room,CNN_w8 sc_z,A24 body_extension_left,4.444444444444445,7.698003589195011,10
+t1 unseen room,CNN_w8 sc_z,A25 body_extension_right,1.8518518518518519,3.2075014954979206,10
+t1 unseen room,CNN_w8 sc_z,A26 jumping_up,39.48717948717949,4.532332849081315,10
+t1 unseen room,CNN_w8 sc_z,A27 bowing,16.333333333333332,14.153915830374762,10
+t1 same recording,CNN_w8_robust sc_z,A01 stretching_relaxing,34.561846375766315,5.138614833694294,23
+t1 same recording,CNN_w8_robust sc_z,A02 chest_expansion_h,34.50060269671741,11.115829495527638,23
+t1 same recording,CNN_w8_robust sc_z,A03 chest_expansion_v,25.62111801242236,12.501263390495819,24
+t1 same recording,CNN_w8_robust sc_z,A04 twist_left,28.04232804232804,5.574419975054357,23
+t1 same recording,CNN_w8_robust sc_z,A05 twist_right,16.11588168965218,14.0102451076867,23
+t1 same recording,CNN_w8_robust sc_z,A06 mark_time,36.5653924750571,2.3439638283412876,25
+t1 same recording,CNN_w8_robust sc_z,A07 limb_extension_left,32.62657535103356,12.249195350224372,23
+t1 same recording,CNN_w8_robust sc_z,A08 limb_extension_right,26.196002578981297,6.810497702535101,23
+t1 same recording,CNN_w8_robust sc_z,A09 lunge_toward_left_front,43.028829134984356,5.323252399108898,22
+t1 same recording,CNN_w8_robust sc_z,A10 lunge_toward_right_front,26.68660684612828,6.872936956013885,25
+t1 same recording,CNN_w8_robust sc_z,A11 limb_extension_both,31.55848155848156,8.244413562415584,24
+t1 same recording,CNN_w8_robust sc_z,A12 squat,20.493042952208107,4.608409815469243,23
+t1 same recording,CNN_w8_robust sc_z,A13 raising_left_hand,12.783882783882783,3.413282652181807,23
+t1 same recording,CNN_w8_robust sc_z,A14 raising_right_hand,23.487159928807525,5.497825547803168,23
+t1 same recording,CNN_w8_robust sc_z,A15 lunge_toward_left_side,28.474979735483938,5.933532999941217,22
+t1 same recording,CNN_w8_robust sc_z,A16 lunge_toward_right_side,36.54320987654321,7.456626602736544,22
+t1 same recording,CNN_w8_robust sc_z,A17 waving_left_hand,30.768539370727495,3.3806448496339963,26
+t1 same recording,CNN_w8_robust sc_z,A18 waving_right_hand,33.96825396825397,5.7406797841349615,24
+t1 same recording,CNN_w8_robust sc_z,A19 picking_up_things,26.878083157152926,3.743942708689088,24
+t1 same recording,CNN_w8_robust sc_z,A20 throwing_toward_left,32.6797385620915,1.1320593513522055,24
+t1 same recording,CNN_w8_robust sc_z,A21 throwing_toward_right,22.102713178294575,9.246760525910913,25
+t1 same recording,CNN_w8_robust sc_z,A22 kicking_toward_left,19.973544973544975,6.843061919248652,24
+t1 same recording,CNN_w8_robust sc_z,A23 kicking_toward_right,12.55189255189255,11.000075829484791,24
+t1 same recording,CNN_w8_robust sc_z,A24 body_extension_left,12.681783824640966,10.298819804457457,24
+t1 same recording,CNN_w8_robust sc_z,A25 body_extension_right,34.284294940032645,7.443533593876082,24
+t1 same recording,CNN_w8_robust sc_z,A26 jumping_up,72.52412075941488,2.6587100062166487,23
+t1 same recording,CNN_w8_robust sc_z,A27 bowing,30.429732868757256,5.7476622679018,23
+t1 unseen recording,CNN_w8_robust sc_z,A01 stretching_relaxing,50.56277056277056,9.239356932955218,7
+t1 unseen recording,CNN_w8_robust sc_z,A02 chest_expansion_h,36.1952861952862,19.44499102821789,7
+t1 unseen recording,CNN_w8_robust sc_z,A03 chest_expansion_v,23.23232323232323,20.176751874179978,6
+t1 unseen recording,CNN_w8_robust sc_z,A04 twist_left,35.71150097465887,15.96194875706902,7
+t1 unseen recording,CNN_w8_robust sc_z,A05 twist_right,21.693121693121693,21.433469947649833,7
+t1 unseen recording,CNN_w8_robust sc_z,A06 mark_time,43.93407761828814,8.631400556036294,5
+t1 unseen recording,CNN_w8_robust sc_z,A07 limb_extension_left,6.666666666666667,11.547005383792515,7
+t1 unseen recording,CNN_w8_robust sc_z,A08 limb_extension_right,21.8013468013468,3.4285205142114976,7
+t1 unseen recording,CNN_w8_robust sc_z,A09 lunge_toward_left_front,19.28811928811929,8.782573544076872,8
+t1 unseen recording,CNN_w8_robust sc_z,A10 lunge_toward_right_front,0.0,0.0,5
+t1 unseen recording,CNN_w8_robust sc_z,A11 limb_extension_both,38.034188034188034,10.441702327239843,6
+t1 unseen recording,CNN_w8_robust sc_z,A12 squat,7.407407407407407,12.830005981991683,7
+t1 unseen recording,CNN_w8_robust sc_z,A13 raising_left_hand,6.666666666666667,11.547005383792515,7
+t1 unseen recording,CNN_w8_robust sc_z,A14 raising_right_hand,8.585858585858587,8.344803859524397,7
+t1 unseen recording,CNN_w8_robust sc_z,A15 lunge_toward_left_side,29.829059829059826,14.995798958790024,8
+t1 unseen recording,CNN_w8_robust sc_z,A16 lunge_toward_right_side,52.33100233100233,8.291457534653805,8
+t1 unseen recording,CNN_w8_robust sc_z,A17 waving_left_hand,22.829509671614932,7.217239803684223,4
+t1 unseen recording,CNN_w8_robust sc_z,A18 waving_right_hand,18.055555555555554,18.788540636762058,6
+t1 unseen recording,CNN_w8_robust sc_z,A19 picking_up_things,22.72727272727273,25.308019831045552,6
+t1 unseen recording,CNN_w8_robust sc_z,A20 throwing_toward_left,5.5555555555555545,9.622504486493762,6
+t1 unseen recording,CNN_w8_robust sc_z,A21 throwing_toward_right,18.518518518518515,16.972502573910518,5
+t1 unseen recording,CNN_w8_robust sc_z,A22 kicking_toward_left,22.99182299182299,5.2373862775627495,6
+t1 unseen recording,CNN_w8_robust sc_z,A23 kicking_toward_right,16.666666666666668,14.433756729740645,6
+t1 unseen recording,CNN_w8_robust sc_z,A24 body_extension_left,21.48148148148148,22.259228446395138,6
+t1 unseen recording,CNN_w8_robust sc_z,A25 body_extension_right,18.160597572362274,4.799516427102139,6
+t1 unseen recording,CNN_w8_robust sc_z,A26 jumping_up,52.04991087344029,18.688545343431244,7
+t1 unseen recording,CNN_w8_robust sc_z,A27 bowing,19.52861952861953,18.33085197146963,7
+t1 unseen room,CNN_w8_robust sc_z,A01 stretching_relaxing,6.37037037037037,5.732012480637956,10
+t1 unseen room,CNN_w8_robust sc_z,A02 chest_expansion_h,32.2061191626409,28.15780095896218,10
+t1 unseen room,CNN_w8_robust sc_z,A03 chest_expansion_v,33.127026230474506,5.440600254348482,10
+t1 unseen room,CNN_w8_robust sc_z,A04 twist_left,8.148148148148147,7.14344500814293,10
+t1 unseen room,CNN_w8_robust sc_z,A05 twist_right,16.203703703703706,7.6494035378973635,10
+t1 unseen room,CNN_w8_robust sc_z,A06 mark_time,23.48347357421768,7.122136867354144,10
+t1 unseen room,CNN_w8_robust sc_z,A07 limb_extension_left,7.8431372549019605,13.584712216226487,10
+t1 unseen room,CNN_w8_robust sc_z,A08 limb_extension_right,27.884615384615387,11.336371271684227,10
+t1 unseen room,CNN_w8_robust sc_z,A09 lunge_toward_left_front,13.461538461538462,12.61045870058077,10
+t1 unseen room,CNN_w8_robust sc_z,A10 lunge_toward_right_front,4.166666666666667,7.216878364870322,10
+t1 unseen room,CNN_w8_robust sc_z,A11 limb_extension_both,47.17382888114596,3.0730647985771142,10
+t1 unseen room,CNN_w8_robust sc_z,A12 squat,4.444444444444445,7.698003589195011,10
+t1 unseen room,CNN_w8_robust sc_z,A13 raising_left_hand,8.888888888888888,8.38870492807861,10
+t1 unseen room,CNN_w8_robust sc_z,A14 raising_right_hand,0.0,0.0,10
+t1 unseen room,CNN_w8_robust sc_z,A15 lunge_toward_left_side,11.616161616161614,10.088375937089989,10
+t1 unseen room,CNN_w8_robust sc_z,A16 lunge_toward_right_side,42.66756232273474,2.6489939878950355,10
+t1 unseen room,CNN_w8_robust sc_z,A17 waving_left_hand,13.640238704177321,12.204965161584504,10
+t1 unseen room,CNN_w8_robust sc_z,A18 waving_right_hand,29.954887218045116,5.3317124942054095,10
+t1 unseen room,CNN_w8_robust sc_z,A19 picking_up_things,5.128205128205129,8.88231183368655,10
+t1 unseen room,CNN_w8_robust sc_z,A20 throwing_toward_left,10.256410256410257,17.7646236673731,10
+t1 unseen room,CNN_w8_robust sc_z,A21 throwing_toward_right,4.761904761904762,8.247860988423223,10
+t1 unseen room,CNN_w8_robust sc_z,A22 kicking_toward_left,24.804105124471253,3.302526062054458,10
+t1 unseen room,CNN_w8_robust sc_z,A23 kicking_toward_right,0.0,0.0,10
+t1 unseen room,CNN_w8_robust sc_z,A24 body_extension_left,10.833333333333334,10.103629710818451,10
+t1 unseen room,CNN_w8_robust sc_z,A25 body_extension_right,0.0,0.0,10
+t1 unseen room,CNN_w8_robust sc_z,A26 jumping_up,42.69632925472748,4.783139922674931,10
+t1 unseen room,CNN_w8_robust sc_z,A27 bowing,7.968574635241301,7.470904260670086,10
+t1 same recording,ResNet-18 global_z,A01 stretching_relaxing,78.0451127819549,8.810798240776089,23
+t1 same recording,ResNet-18 global_z,A02 chest_expansion_h,85.14285714285715,4.1999186838878595,23
+t1 same recording,ResNet-18 global_z,A03 chest_expansion_v,84.33268858800773,6.295187837649844,24
+t1 same recording,ResNet-18 global_z,A04 twist_left,91.17552334943639,2.2250209918732198,23
+t1 same recording,ResNet-18 global_z,A05 twist_right,87.50628930817611,4.490569340942707,23
+t1 same recording,ResNet-18 global_z,A06 mark_time,79.84856551316177,5.274836419475796,25
+t1 same recording,ResNet-18 global_z,A07 limb_extension_left,95.52188552188552,2.222987318551388,23
+t1 same recording,ResNet-18 global_z,A08 limb_extension_right,94.81335090030741,1.285536172503914,23
+t1 same recording,ResNet-18 global_z,A09 lunge_toward_left_front,97.77777777777777,0.0,22
+t1 same recording,ResNet-18 global_z,A10 lunge_toward_right_front,94.86883287422371,2.8626711769203133,25
+t1 same recording,ResNet-18 global_z,A11 limb_extension_both,96.7556253270539,3.9848856857134325,24
+t1 same recording,ResNet-18 global_z,A12 squat,94.2330489601535,3.280387387953454,23
+t1 same recording,ResNet-18 global_z,A13 raising_left_hand,93.23232323232322,2.274410151353072,23
+t1 same recording,ResNet-18 global_z,A14 raising_right_hand,91.77294685990337,3.8271938817456888,23
+t1 same recording,ResNet-18 global_z,A15 lunge_toward_left_side,88.26599326599326,3.003387763966234,22
+t1 same recording,ResNet-18 global_z,A16 lunge_toward_right_side,84.28089184391706,5.689651964297846,22
+t1 same recording,ResNet-18 global_z,A17 waving_left_hand,88.74912648497555,1.8906707559005884,26
+t1 same recording,ResNet-18 global_z,A18 waving_right_hand,88.84945282460812,4.398535686488331,24
+t1 same recording,ResNet-18 global_z,A19 picking_up_things,90.7775722068044,1.2394897322377998,24
+t1 same recording,ResNet-18 global_z,A20 throwing_toward_left,86.34920634920634,2.289238905056501,24
+t1 same recording,ResNet-18 global_z,A21 throwing_toward_right,90.95390070921985,4.46808932792776,25
+t1 same recording,ResNet-18 global_z,A22 kicking_toward_left,83.10671936758894,6.161734609212442,24
+t1 same recording,ResNet-18 global_z,A23 kicking_toward_right,80.00738279808047,0.9413284691217988,24
+t1 same recording,ResNet-18 global_z,A24 body_extension_left,95.12056737588652,5.37339712941702,24
+t1 same recording,ResNet-18 global_z,A25 body_extension_right,90.9700332963374,3.769647354832611,24
+t1 same recording,ResNet-18 global_z,A26 jumping_up,88.08800115790997,2.5912682532968163,23
+t1 same recording,ResNet-18 global_z,A27 bowing,97.24996381531336,3.1083130248796755,23
+t1 unseen recording,ResNet-18 global_z,A01 stretching_relaxing,19.393939393939394,1.049727762162955,7
+t1 unseen recording,ResNet-18 global_z,A02 chest_expansion_h,21.746031746031747,6.141441943540667,7
+t1 unseen recording,ResNet-18 global_z,A03 chest_expansion_v,0.0,0.0,6
+t1 unseen recording,ResNet-18 global_z,A04 twist_left,0.0,0.0,7
+t1 unseen recording,ResNet-18 global_z,A05 twist_right,4.444444444444445,7.698003589195011,7
+t1 unseen recording,ResNet-18 global_z,A06 mark_time,5.128205128205129,8.88231183368655,5
+t1 unseen recording,ResNet-18 global_z,A07 limb_extension_left,0.0,0.0,7
+t1 unseen recording,ResNet-18 global_z,A08 limb_extension_right,0.0,0.0,7
+t1 unseen recording,ResNet-18 global_z,A09 lunge_toward_left_front,0.0,0.0,8
+t1 unseen recording,ResNet-18 global_z,A10 lunge_toward_right_front,14.652014652014651,14.29979582120376,5
+t1 unseen recording,ResNet-18 global_z,A11 limb_extension_both,0.0,0.0,6
+t1 unseen recording,ResNet-18 global_z,A12 squat,41.00529100529101,11.120555321155399,7
+t1 unseen recording,ResNet-18 global_z,A13 raising_left_hand,4.444444444444445,7.698003589195011,7
+t1 unseen recording,ResNet-18 global_z,A14 raising_right_hand,3.9215686274509802,6.7923561081132435,7
+t1 unseen recording,ResNet-18 global_z,A15 lunge_toward_left_side,42.792022792022784,14.734936971216335,8
+t1 unseen recording,ResNet-18 global_z,A16 lunge_toward_right_side,23.194014447884417,1.9949430776288253,8
+t1 unseen recording,ResNet-18 global_z,A17 waving_left_hand,0.0,0.0,4
+t1 unseen recording,ResNet-18 global_z,A18 waving_right_hand,0.0,0.0,6
+t1 unseen recording,ResNet-18 global_z,A19 picking_up_things,24.145299145299145,7.090025650870539,6
+t1 unseen recording,ResNet-18 global_z,A20 throwing_toward_left,0.0,0.0,6
+t1 unseen recording,ResNet-18 global_z,A21 throwing_toward_right,0.0,0.0,5
+t1 unseen recording,ResNet-18 global_z,A22 kicking_toward_left,43.452380952380956,6.271222471936154,6
+t1 unseen recording,ResNet-18 global_z,A23 kicking_toward_right,11.188811188811188,9.79020979020979,6
+t1 unseen recording,ResNet-18 global_z,A24 body_extension_left,21.01010101010101,18.830190218555224,6
+t1 unseen recording,ResNet-18 global_z,A25 body_extension_right,23.21428571428571,9.278843611976127,6
+t1 unseen recording,ResNet-18 global_z,A26 jumping_up,37.89682539682539,4.774289450601574,7
+t1 unseen recording,ResNet-18 global_z,A27 bowing,17.222222222222225,14.938144066387503,7
+t1 unseen room,ResNet-18 global_z,A01 stretching_relaxing,5.808080808080807,5.044187968544994,10
+t1 unseen room,ResNet-18 global_z,A02 chest_expansion_h,9.096185737976782,0.8422274801806285,10
+t1 unseen room,ResNet-18 global_z,A03 chest_expansion_v,2.898550724637681,5.020437123388049,10
+t1 unseen room,ResNet-18 global_z,A04 twist_left,0.0,0.0,10
+t1 unseen room,ResNet-18 global_z,A05 twist_right,7.3809523809523805,7.50283393170892,10
+t1 unseen room,ResNet-18 global_z,A06 mark_time,7.021604938271604,7.4374871519141434,10
+t1 unseen room,ResNet-18 global_z,A07 limb_extension_left,6.539074960127592,5.70830308394682,10
+t1 unseen room,ResNet-18 global_z,A08 limb_extension_right,4.761904761904762,8.247860988423223,10
+t1 unseen room,ResNet-18 global_z,A09 lunge_toward_left_front,9.7953216374269,10.602187578547305,10
+t1 unseen room,ResNet-18 global_z,A10 lunge_toward_right_front,25.774367718101733,14.823058465132029,10
+t1 unseen room,ResNet-18 global_z,A11 limb_extension_both,27.38095238095238,2.061965247105805,10
+t1 unseen room,ResNet-18 global_z,A12 squat,0.0,0.0,10
+t1 unseen room,ResNet-18 global_z,A13 raising_left_hand,6.778206778206777,5.905265313623256,10
+t1 unseen room,ResNet-18 global_z,A14 raising_right_hand,0.0,0.0,10
+t1 unseen room,ResNet-18 global_z,A15 lunge_toward_left_side,12.525252525252526,12.14139733439735,10
+t1 unseen room,ResNet-18 global_z,A16 lunge_toward_right_side,17.46031746031746,16.723259925163074,10
+t1 unseen room,ResNet-18 global_z,A17 waving_left_hand,3.7037037037037037,6.415002990995841,10
+t1 unseen room,ResNet-18 global_z,A18 waving_right_hand,10.822510822510822,9.572876358223368,10
+t1 unseen room,ResNet-18 global_z,A19 picking_up_things,0.0,0.0,10
+t1 unseen room,ResNet-18 global_z,A20 throwing_toward_left,5.128205128205129,8.88231183368655,10
+t1 unseen room,ResNet-18 global_z,A21 throwing_toward_right,10.0,8.819171036881968,10
+t1 unseen room,ResNet-18 global_z,A22 kicking_toward_left,0.0,0.0,10
+t1 unseen room,ResNet-18 global_z,A23 kicking_toward_right,0.0,0.0,10
+t1 unseen room,ResNet-18 global_z,A24 body_extension_left,0.0,0.0,10
+t1 unseen room,ResNet-18 global_z,A25 body_extension_right,11.682539682539684,10.23148550018219,10
+t1 unseen room,ResNet-18 global_z,A26 jumping_up,26.235547288178868,4.574332452457588,10
+t1 unseen room,ResNet-18 global_z,A27 bowing,3.9215686274509802,6.7923561081132435,10
+t1 same recording,ResNet-18 sc_z,A01 stretching_relaxing,54.89522417153996,10.019901745960976,23
+t1 same recording,ResNet-18 sc_z,A02 chest_expansion_h,48.12292168329319,13.598512451501607,23
+t1 same recording,ResNet-18 sc_z,A03 chest_expansion_v,45.61904761904762,3.8368070625683224,24
+t1 same recording,ResNet-18 sc_z,A04 twist_left,64.05375139977603,7.765167754904125,23
+t1 same recording,ResNet-18 sc_z,A05 twist_right,53.944444444444436,7.303601344035191,23
+t1 same recording,ResNet-18 sc_z,A06 mark_time,53.81386597192068,1.3036132869240369,25
+t1 same recording,ResNet-18 sc_z,A07 limb_extension_left,52.38095238095238,4.761904761904763,23
+t1 same recording,ResNet-18 sc_z,A08 limb_extension_right,44.11981172443304,10.979356711144492,23
+t1 same recording,ResNet-18 sc_z,A09 lunge_toward_left_front,87.03342206447796,6.13763874065693,22
+t1 same recording,ResNet-18 sc_z,A10 lunge_toward_right_front,78.26373626373625,6.615822700984985,25
+t1 same recording,ResNet-18 sc_z,A11 limb_extension_both,53.180054255927395,5.61465255478025,24
+t1 same recording,ResNet-18 sc_z,A12 squat,81.73732192326979,7.302549159646395,23
+t1 same recording,ResNet-18 sc_z,A13 raising_left_hand,42.438878950506854,11.059686411458904,23
+t1 same recording,ResNet-18 sc_z,A14 raising_right_hand,47.81344469979654,10.257660011447333,23
+t1 same recording,ResNet-18 sc_z,A15 lunge_toward_left_side,76.59574468085107,0.0,22
+t1 same recording,ResNet-18 sc_z,A16 lunge_toward_right_side,73.53191489361701,8.42854018937188,22
+t1 same recording,ResNet-18 sc_z,A17 waving_left_hand,48.494098494098495,6.667139992828029,26
+t1 same recording,ResNet-18 sc_z,A18 waving_right_hand,44.909297052154194,15.82829381695565,24
+t1 same recording,ResNet-18 sc_z,A19 picking_up_things,61.46572104018912,9.008302072462241,24
+t1 same recording,ResNet-18 sc_z,A20 throwing_toward_left,70.19715293524818,0.7381919232621301,24
+t1 same recording,ResNet-18 sc_z,A21 throwing_toward_right,72.25925925925925,13.324225284190762,25
+t1 same recording,ResNet-18 sc_z,A22 kicking_toward_left,61.34542705971278,12.236608711309897,24
+t1 same recording,ResNet-18 sc_z,A23 kicking_toward_right,55.77235772357724,6.099186775125544,24
+t1 same recording,ResNet-18 sc_z,A24 body_extension_left,70.39564654980151,5.406150811744237,24
+t1 same recording,ResNet-18 sc_z,A25 body_extension_right,78.23984526112184,2.286574548846586,24
+t1 same recording,ResNet-18 sc_z,A26 jumping_up,75.00582343349639,3.8588937134644903,23
+t1 same recording,ResNet-18 sc_z,A27 bowing,67.09976733103467,10.080652272660581,23
+t1 unseen recording,ResNet-18 sc_z,A01 stretching_relaxing,75.3968253968254,6.873217490352692,7
+t1 unseen recording,ResNet-18 sc_z,A02 chest_expansion_h,28.412698412698415,11.66747648630924,7
+t1 unseen recording,ResNet-18 sc_z,A03 chest_expansion_v,40.83247334021328,6.950702534323886,6
+t1 unseen recording,ResNet-18 sc_z,A04 twist_left,23.055555555555554,14.821468413282334,7
+t1 unseen recording,ResNet-18 sc_z,A05 twist_right,6.666666666666667,11.547005383792515,7
+t1 unseen recording,ResNet-18 sc_z,A06 mark_time,28.061002178649236,6.646558593697028,5
+t1 unseen recording,ResNet-18 sc_z,A07 limb_extension_left,14.074074074074074,12.239045660635782,7
+t1 unseen recording,ResNet-18 sc_z,A08 limb_extension_right,0.0,0.0,7
+t1 unseen recording,ResNet-18 sc_z,A09 lunge_toward_left_front,0.0,0.0,8
+t1 unseen recording,ResNet-18 sc_z,A10 lunge_toward_right_front,5.5555555555555545,9.622504486493762,5
+t1 unseen recording,ResNet-18 sc_z,A11 limb_extension_both,35.45454545454546,15.020646947143915,6
+t1 unseen recording,ResNet-18 sc_z,A12 squat,27.542087542087543,14.666073023204975,7
+t1 unseen recording,ResNet-18 sc_z,A13 raising_left_hand,19.751082251082252,8.149824928852464,7
+t1 unseen recording,ResNet-18 sc_z,A14 raising_right_hand,9.049773755656108,8.043614857299175,7
+t1 unseen recording,ResNet-18 sc_z,A15 lunge_toward_left_side,15.384615384615385,26.646935501059648,8
+t1 unseen recording,ResNet-18 sc_z,A16 lunge_toward_right_side,19.72222222222222,11.794929858645633,8
+t1 unseen recording,ResNet-18 sc_z,A17 waving_left_hand,14.334554334554335,1.0265127988758829,4
+t1 unseen recording,ResNet-18 sc_z,A18 waving_right_hand,5.128205128205129,8.88231183368655,6
+t1 unseen recording,ResNet-18 sc_z,A19 picking_up_things,36.11111111111111,12.72937693043289,6
+t1 unseen recording,ResNet-18 sc_z,A20 throwing_toward_left,4.761904761904762,8.247860988423223,6
+t1 unseen recording,ResNet-18 sc_z,A21 throwing_toward_right,16.842105263157894,20.734437477465484,5
+t1 unseen recording,ResNet-18 sc_z,A22 kicking_toward_left,16.883116883116884,2.2494166332063354,6
+t1 unseen recording,ResNet-18 sc_z,A23 kicking_toward_right,4.444444444444445,7.698003589195011,6
+t1 unseen recording,ResNet-18 sc_z,A24 body_extension_left,7.407407407407407,12.830005981991683,6
+t1 unseen recording,ResNet-18 sc_z,A25 body_extension_right,27.363864205969467,13.49413409272573,6
+t1 unseen recording,ResNet-18 sc_z,A26 jumping_up,53.492063492063494,3.574073094983395,7
+t1 unseen recording,ResNet-18 sc_z,A27 bowing,26.190476190476186,8.584645893961879,7
+t1 unseen room,ResNet-18 sc_z,A01 stretching_relaxing,20.512820512820515,17.7646236673731,10
+t1 unseen room,ResNet-18 sc_z,A02 chest_expansion_h,8.465608465608465,7.50129464484541,10
+t1 unseen room,ResNet-18 sc_z,A03 chest_expansion_v,24.603174603174597,6.873217490352688,10
+t1 unseen room,ResNet-18 sc_z,A04 twist_left,0.0,0.0,10
+t1 unseen room,ResNet-18 sc_z,A05 twist_right,10.444444444444445,2.694301256218254,10
+t1 unseen room,ResNet-18 sc_z,A06 mark_time,19.457013574660635,17.923350516143312,10
+t1 unseen room,ResNet-18 sc_z,A07 limb_extension_left,12.265512265512264,13.841535813125496,10
+t1 unseen room,ResNet-18 sc_z,A08 limb_extension_right,13.095238095238095,12.542444943872308,10
+t1 unseen room,ResNet-18 sc_z,A09 lunge_toward_left_front,0.0,0.0,10
+t1 unseen room,ResNet-18 sc_z,A10 lunge_toward_right_front,20.606060606060606,6.298366572977734,10
+t1 unseen room,ResNet-18 sc_z,A11 limb_extension_both,30.097680097680097,20.246449913368966,10
+t1 unseen room,ResNet-18 sc_z,A12 squat,5.5555555555555545,9.622504486493762,10
+t1 unseen room,ResNet-18 sc_z,A13 raising_left_hand,18.174603174603174,10.023592728492957,10
+t1 unseen room,ResNet-18 sc_z,A14 raising_right_hand,15.35014005602241,4.21956976081805,10
+t1 unseen room,ResNet-18 sc_z,A15 lunge_toward_left_side,0.0,0.0,10
+t1 unseen room,ResNet-18 sc_z,A16 lunge_toward_right_side,24.348852509772048,4.6853950278686,10
+t1 unseen room,ResNet-18 sc_z,A17 waving_left_hand,13.535353535353535,13.6374859246365,10
+t1 unseen room,ResNet-18 sc_z,A18 waving_right_hand,14.850427350427351,2.1340795251536506,10
+t1 unseen room,ResNet-18 sc_z,A19 picking_up_things,13.017175862593099,1.1281218270102065,10
+t1 unseen room,ResNet-18 sc_z,A20 throwing_toward_left,0.0,0.0,10
+t1 unseen room,ResNet-18 sc_z,A21 throwing_toward_right,5.808080808080807,5.044187968544994,10
+t1 unseen room,ResNet-18 sc_z,A22 kicking_toward_left,6.349206349206349,10.9971479845643,10
+t1 unseen room,ResNet-18 sc_z,A23 kicking_toward_right,8.088235294117647,7.01425883394813,10
+t1 unseen room,ResNet-18 sc_z,A24 body_extension_left,0.0,0.0,10
+t1 unseen room,ResNet-18 sc_z,A25 body_extension_right,0.0,0.0,10
+t1 unseen room,ResNet-18 sc_z,A26 jumping_up,29.29348643634358,6.2529713273360095,10
+t1 unseen room,ResNet-18 sc_z,A27 bowing,0.0,0.0,10
+S1 official,CNN_w8 global_z,A01 stretching_relaxing,0.0,0.0,8
+S1 official,CNN_w8 global_z,A02 chest_expansion_h,4.166666666666667,7.216878364870322,8
+S1 official,CNN_w8 global_z,A03 chest_expansion_v,12.5,21.650635094610966,8
+S1 official,CNN_w8 global_z,A04 twist_left,17.138009049773757,5.719945190088909,8
+S1 official,CNN_w8 global_z,A05 twist_right,3.9215686274509802,6.7923561081132435,8
+S1 official,CNN_w8 global_z,A06 mark_time,19.258639910813823,5.072387199735726,8
+S1 official,CNN_w8 global_z,A07 limb_extension_left,0.0,0.0,8
+S1 official,CNN_w8 global_z,A08 limb_extension_right,2.4691358024691357,4.276668660663894,8
+S1 official,CNN_w8 global_z,A09 lunge_toward_left_front,15.61544157893042,7.178433723966422,8
+S1 official,CNN_w8 global_z,A10 lunge_toward_right_front,4.761904761904762,8.247860988423223,8
+S1 official,CNN_w8 global_z,A11 limb_extension_both,6.588235294117648,6.008068392848801,8
+S1 official,CNN_w8 global_z,A12 squat,14.444444444444443,13.47150628109127,8
+S1 official,CNN_w8 global_z,A13 raising_left_hand,0.0,0.0,8
+S1 official,CNN_w8 global_z,A14 raising_right_hand,3.9215686274509802,6.7923561081132435,8
+S1 official,CNN_w8 global_z,A15 lunge_toward_left_side,40.676883780332055,11.672206960955226,8
+S1 official,CNN_w8 global_z,A16 lunge_toward_right_side,35.17740429505135,6.548399170610052,8
+S1 official,CNN_w8 global_z,A17 waving_left_hand,3.9215686274509802,6.7923561081132435,8
+S1 official,CNN_w8 global_z,A18 waving_right_hand,14.285714285714285,14.285714285714285,8
+S1 official,CNN_w8 global_z,A19 picking_up_things,0.0,0.0,8
+S1 official,CNN_w8 global_z,A20 throwing_toward_left,0.0,0.0,8
+S1 official,CNN_w8 global_z,A21 throwing_toward_right,14.017094017094017,13.38582697466796,8
+S1 official,CNN_w8 global_z,A22 kicking_toward_left,0.0,0.0,8
+S1 official,CNN_w8 global_z,A23 kicking_toward_right,9.89010989010989,8.582691951545774,8
+S1 official,CNN_w8 global_z,A24 body_extension_left,8.611111111111112,7.4690720331937515,8
+S1 official,CNN_w8 global_z,A25 body_extension_right,0.0,0.0,8
+S1 official,CNN_w8 global_z,A26 jumping_up,43.20175438596491,6.321726011140164,8
+S1 official,CNN_w8 global_z,A27 bowing,11.111111111111112,10.183501544346312,8
+S1 official,CNN_w8 sc_z,A01 stretching_relaxing,39.81481481481482,37.71372565632648,8
+S1 official,CNN_w8 sc_z,A02 chest_expansion_h,27.51322751322751,24.037707283810683,8
+S1 official,CNN_w8 sc_z,A03 chest_expansion_v,29.908103592314117,14.222551597620628,8
+S1 official,CNN_w8 sc_z,A04 twist_left,13.852813852813853,13.64151623947076,8
+S1 official,CNN_w8 sc_z,A05 twist_right,33.529411764705884,3.0565602486509613,8
+S1 official,CNN_w8 sc_z,A06 mark_time,28.60983102918587,3.629184645570433,8
+S1 official,CNN_w8 sc_z,A07 limb_extension_left,10.822510822510822,9.572876358223368,8
+S1 official,CNN_w8 sc_z,A08 limb_extension_right,13.140096618357488,13.044551754000132,8
+S1 official,CNN_w8 sc_z,A09 lunge_toward_left_front,17.245263696876602,3.3913117457847535,8
+S1 official,CNN_w8 sc_z,A10 lunge_toward_right_front,5.128205128205129,8.88231183368655,8
+S1 official,CNN_w8 sc_z,A11 limb_extension_both,43.333333333333336,15.275252316519467,8
+S1 official,CNN_w8 sc_z,A12 squat,15.873015873015872,16.723259925163074,8
+S1 official,CNN_w8 sc_z,A13 raising_left_hand,5.128205128205129,8.88231183368655,8
+S1 official,CNN_w8 sc_z,A14 raising_right_hand,14.444444444444443,13.47150628109127,8
+S1 official,CNN_w8 sc_z,A15 lunge_toward_left_side,18.585858585858585,10.5858393091042,8
+S1 official,CNN_w8 sc_z,A16 lunge_toward_right_side,36.39371381306865,8.485239770542373,8
+S1 official,CNN_w8 sc_z,A17 waving_left_hand,19.202279202279204,3.487905627989262,8
+S1 official,CNN_w8 sc_z,A18 waving_right_hand,24.393939393939394,5.932355136500573,8
+S1 official,CNN_w8 sc_z,A19 picking_up_things,6.666666666666667,11.547005383792515,8
+S1 official,CNN_w8 sc_z,A20 throwing_toward_left,5.128205128205129,8.88231183368655,8
+S1 official,CNN_w8 sc_z,A21 throwing_toward_right,7.407407407407407,12.830005981991683,8
+S1 official,CNN_w8 sc_z,A22 kicking_toward_left,3.508771929824561,6.077371254627638,8
+S1 official,CNN_w8 sc_z,A23 kicking_toward_right,15.757575757575756,14.122642663916414,8
+S1 official,CNN_w8 sc_z,A24 body_extension_left,20.25641025641026,17.54678165223141,8
+S1 official,CNN_w8 sc_z,A25 body_extension_right,0.0,0.0,8
+S1 official,CNN_w8 sc_z,A26 jumping_up,49.621212121212125,13.07229842934651,8
+S1 official,CNN_w8 sc_z,A27 bowing,37.03703703703704,9.251848886516145,8
+S1 official,CNN_w8_robust sc_z,A01 stretching_relaxing,38.91402714932127,35.846701032286624,8
+S1 official,CNN_w8_robust sc_z,A02 chest_expansion_h,32.804232804232804,29.110147520590306,8
+S1 official,CNN_w8_robust sc_z,A03 chest_expansion_v,32.265512265512264,9.177625308691152,8
+S1 official,CNN_w8_robust sc_z,A04 twist_left,14.447884416924664,15.959544621030595,8
+S1 official,CNN_w8_robust sc_z,A05 twist_right,28.89767237593324,3.8868791035003047,8
+S1 official,CNN_w8_robust sc_z,A06 mark_time,36.26003626003626,15.679508608809606,8
+S1 official,CNN_w8_robust sc_z,A07 limb_extension_left,16.666666666666668,3.333333333333333,8
+S1 official,CNN_w8_robust sc_z,A08 limb_extension_right,22.023809523809522,19.58866984750516,8
+S1 official,CNN_w8_robust sc_z,A09 lunge_toward_left_front,16.346320346320347,7.596740267869877,8
+S1 official,CNN_w8_robust sc_z,A10 lunge_toward_right_front,10.559006211180124,9.275269890104397,8
+S1 official,CNN_w8_robust sc_z,A11 limb_extension_both,53.73737373737373,13.351686175239031,8
+S1 official,CNN_w8_robust sc_z,A12 squat,17.320261437908496,17.656134195085098,8
+S1 official,CNN_w8_robust sc_z,A13 raising_left_hand,4.444444444444445,7.698003589195011,8
+S1 official,CNN_w8_robust sc_z,A14 raising_right_hand,7.407407407407407,12.830005981991683,8
+S1 official,CNN_w8_robust sc_z,A15 lunge_toward_left_side,24.64975845410628,11.277393387849365,8
+S1 official,CNN_w8_robust sc_z,A16 lunge_toward_right_side,32.73809523809524,6.760605173571754,8
+S1 official,CNN_w8_robust sc_z,A17 waving_left_hand,19.574074074074073,6.190477886310987,8
+S1 official,CNN_w8_robust sc_z,A18 waving_right_hand,31.62393162393162,15.455676341901816,8
+S1 official,CNN_w8_robust sc_z,A19 picking_up_things,6.666666666666667,11.547005383792515,8
+S1 official,CNN_w8_robust sc_z,A20 throwing_toward_left,3.1746031746031744,5.49857399228215,8
+S1 official,CNN_w8_robust sc_z,A21 throwing_toward_right,6.349206349206349,10.9971479845643,8
+S1 official,CNN_w8_robust sc_z,A22 kicking_toward_left,6.349206349206349,10.9971479845643,8
+S1 official,CNN_w8_robust sc_z,A23 kicking_toward_right,9.572649572649572,8.353361861791875,8
+S1 official,CNN_w8_robust sc_z,A24 body_extension_left,10.526315789473683,18.232113763882918,8
+S1 official,CNN_w8_robust sc_z,A25 body_extension_right,6.060606060606061,10.49727762162956,8
+S1 official,CNN_w8_robust sc_z,A26 jumping_up,56.127450980392155,8.06592287838448,8
+S1 official,CNN_w8_robust sc_z,A27 bowing,27.994227994227995,24.88832399694128,8
+S1 official,ResNet-18 global_z,A01 stretching_relaxing,20.098039215686274,18.150498609385902,8
+S1 official,ResNet-18 global_z,A02 chest_expansion_h,0.0,0.0,8
+S1 official,ResNet-18 global_z,A03 chest_expansion_v,0.0,0.0,8
+S1 official,ResNet-18 global_z,A04 twist_left,0.0,0.0,8
+S1 official,ResNet-18 global_z,A05 twist_right,4.761904761904762,8.247860988423223,8
+S1 official,ResNet-18 global_z,A06 mark_time,0.0,0.0,8
+S1 official,ResNet-18 global_z,A07 limb_extension_left,4.301075268817204,7.449680892769364,8
+S1 official,ResNet-18 global_z,A08 limb_extension_right,0.0,0.0,8
+S1 official,ResNet-18 global_z,A09 lunge_toward_left_front,20.622119815668203,5.619238893206083,8
+S1 official,ResNet-18 global_z,A10 lunge_toward_right_front,4.761904761904762,8.247860988423223,8
+S1 official,ResNet-18 global_z,A11 limb_extension_both,5.5555555555555545,9.622504486493762,8
+S1 official,ResNet-18 global_z,A12 squat,12.46376811594203,10.872463381745536,8
+S1 official,ResNet-18 global_z,A13 raising_left_hand,3.6036036036036037,6.241624531779737,8
+S1 official,ResNet-18 global_z,A14 raising_right_hand,3.7037037037037037,6.415002990995841,8
+S1 official,ResNet-18 global_z,A15 lunge_toward_left_side,20.70818070818071,2.105935107433493,8
+S1 official,ResNet-18 global_z,A16 lunge_toward_right_side,15.253968253968253,6.579417733911501,8
+S1 official,ResNet-18 global_z,A17 waving_left_hand,0.0,0.0,8
+S1 official,ResNet-18 global_z,A18 waving_right_hand,2.150537634408602,3.724840446384682,8
+S1 official,ResNet-18 global_z,A19 picking_up_things,20.85278555866791,8.486636522703648,8
+S1 official,ResNet-18 global_z,A20 throwing_toward_left,4.444444444444445,7.698003589195011,8
+S1 official,ResNet-18 global_z,A21 throwing_toward_right,0.0,0.0,8
+S1 official,ResNet-18 global_z,A22 kicking_toward_left,3.1746031746031744,5.49857399228215,8
+S1 official,ResNet-18 global_z,A23 kicking_toward_right,10.74074074074074,11.129614223197569,8
+S1 official,ResNet-18 global_z,A24 body_extension_left,19.365079365079364,19.055553902804977,8
+S1 official,ResNet-18 global_z,A25 body_extension_right,0.0,0.0,8
+S1 official,ResNet-18 global_z,A26 jumping_up,21.11111111111111,8.38870492807861,8
+S1 official,ResNet-18 global_z,A27 bowing,7.6190476190476195,6.867716715169504,8
+S1 official,ResNet-18 sc_z,A01 stretching_relaxing,65.21217573849154,10.83087231820106,8
+S1 official,ResNet-18 sc_z,A02 chest_expansion_h,42.05128205128205,13.798588766229447,8
+S1 official,ResNet-18 sc_z,A03 chest_expansion_v,20.11904761904762,15.172384359932781,8
+S1 official,ResNet-18 sc_z,A04 twist_left,3.1746031746031744,5.49857399228215,8
+S1 official,ResNet-18 sc_z,A05 twist_right,14.056776556776557,1.4558711625993266,8
+S1 official,ResNet-18 sc_z,A06 mark_time,32.79054916985952,9.832053933811633,8
+S1 official,ResNet-18 sc_z,A07 limb_extension_left,15.654520917678811,5.268345828864543,8
+S1 official,ResNet-18 sc_z,A08 limb_extension_right,0.0,0.0,8
+S1 official,ResNet-18 sc_z,A09 lunge_toward_left_front,4.761904761904762,8.247860988423223,8
+S1 official,ResNet-18 sc_z,A10 lunge_toward_right_front,21.367521367521366,8.798023406808733,8
+S1 official,ResNet-18 sc_z,A11 limb_extension_both,25.620915032679736,1.8112949621635337,8
+S1 official,ResNet-18 sc_z,A12 squat,40.11904761904762,2.6805548212375467,8
+S1 official,ResNet-18 sc_z,A13 raising_left_hand,3.9215686274509802,6.7923561081132435,8
+S1 official,ResNet-18 sc_z,A14 raising_right_hand,0.0,0.0,8
+S1 official,ResNet-18 sc_z,A15 lunge_toward_left_side,21.288515406162464,18.740312250619308,8
+S1 official,ResNet-18 sc_z,A16 lunge_toward_right_side,21.48148148148148,1.283000598199168,8
+S1 official,ResNet-18 sc_z,A17 waving_left_hand,9.696969696969697,10.013764631429277,8
+S1 official,ResNet-18 sc_z,A18 waving_right_hand,11.18421052631579,1.139507110242683,8
+S1 official,ResNet-18 sc_z,A19 picking_up_things,17.52586594691858,8.280485920986093,8
+S1 official,ResNet-18 sc_z,A20 throwing_toward_left,9.89010989010989,8.582691951545774,8
+S1 official,ResNet-18 sc_z,A21 throwing_toward_right,4.761904761904762,8.247860988423223,8
+S1 official,ResNet-18 sc_z,A22 kicking_toward_left,9.569377990430622,9.128604798248285,8
+S1 official,ResNet-18 sc_z,A23 kicking_toward_right,21.11111111111111,9.493337494797256,8
+S1 official,ResNet-18 sc_z,A24 body_extension_left,29.689608636977056,13.460143200854716,8
+S1 official,ResNet-18 sc_z,A25 body_extension_right,8.333333333333334,14.433756729740644,8
+S1 official,ResNet-18 sc_z,A26 jumping_up,34.17989417989418,12.683854088207896,8
+S1 official,ResNet-18 sc_z,A27 bowing,28.412698412698415,11.66747648630924,8
+S2 official,CNN_w8 global_z,A01 stretching_relaxing,8.333333333333334,14.433756729740644,8
+S2 official,CNN_w8 global_z,A02 chest_expansion_h,5.128205128205129,8.88231183368655,8
+S2 official,CNN_w8 global_z,A03 chest_expansion_v,14.79076479076479,4.623800857146354,8
+S2 official,CNN_w8 global_z,A04 twist_left,9.206349206349207,7.987140079624841,8
+S2 official,CNN_w8 global_z,A05 twist_right,21.32756132756133,13.030327000404622,8
+S2 official,CNN_w8 global_z,A06 mark_time,30.73950204384987,4.058052685993359,8
+S2 official,CNN_w8 global_z,A07 limb_extension_left,13.227513227513228,5.102460720102092,8
+S2 official,CNN_w8 global_z,A08 limb_extension_right,10.189374895257247,2.1870768146737327,8
+S2 official,CNN_w8 global_z,A09 lunge_toward_left_front,25.555555555555557,15.840641588203617,8
+S2 official,CNN_w8 global_z,A10 lunge_toward_right_front,28.679653679653683,12.742558626893317,8
+S2 official,CNN_w8 global_z,A11 limb_extension_both,17.543859649122805,30.3868562731382,8
+S2 official,CNN_w8 global_z,A12 squat,0.0,0.0,8
+S2 official,CNN_w8 global_z,A13 raising_left_hand,0.0,0.0,8
+S2 official,CNN_w8 global_z,A14 raising_right_hand,7.675438596491229,6.7199795815984915,8
+S2 official,CNN_w8 global_z,A15 lunge_toward_left_side,5.128205128205129,8.88231183368655,8
+S2 official,CNN_w8 global_z,A16 lunge_toward_right_side,22.424242424242422,20.436018545560444,8
+S2 official,CNN_w8 global_z,A17 waving_left_hand,10.0,17.320508075688775,8
+S2 official,CNN_w8 global_z,A18 waving_right_hand,23.888888888888886,10.046189622236177,8
+S2 official,CNN_w8 global_z,A19 picking_up_things,24.708216619981325,12.838272428683602,8
+S2 official,CNN_w8 global_z,A20 throwing_toward_left,12.16931216931217,11.261268070789821,8
+S2 official,CNN_w8 global_z,A21 throwing_toward_right,0.0,0.0,8
+S2 official,CNN_w8 global_z,A22 kicking_toward_left,5.797101449275362,10.040874246776099,8
+S2 official,CNN_w8 global_z,A23 kicking_toward_right,10.833333333333334,10.103629710818451,8
+S2 official,CNN_w8 global_z,A24 body_extension_left,9.104938271604938,7.969599588688491,8
+S2 official,CNN_w8 global_z,A25 body_extension_right,19.096459096459096,8.26941499909035,8
+S2 official,CNN_w8 global_z,A26 jumping_up,54.456327985739755,4.4124398554319315,8
+S2 official,CNN_w8 global_z,A27 bowing,41.666666666666664,14.433756729740644,8
+S2 official,CNN_w8 sc_z,A01 stretching_relaxing,31.968810916179336,17.9040350927174,8
+S2 official,CNN_w8 sc_z,A02 chest_expansion_h,20.623973727422,6.672164816018861,8
+S2 official,CNN_w8 sc_z,A03 chest_expansion_v,26.388888888888886,10.485881160098264,8
+S2 official,CNN_w8 sc_z,A04 twist_left,22.857142857142858,4.948716593053934,8
+S2 official,CNN_w8 sc_z,A05 twist_right,30.91000502765209,4.315447908229569,8
+S2 official,CNN_w8 sc_z,A06 mark_time,37.06585303839308,13.959187978306158,8
+S2 official,CNN_w8 sc_z,A07 limb_extension_left,16.666666666666668,19.094065395649334,8
+S2 official,CNN_w8 sc_z,A08 limb_extension_right,12.121212121212123,20.99455524325912,8
+S2 official,CNN_w8 sc_z,A09 lunge_toward_left_front,22.888888888888886,8.064554360721802,8
+S2 official,CNN_w8 sc_z,A10 lunge_toward_right_front,18.315508021390375,6.618659783147896,8
+S2 official,CNN_w8 sc_z,A11 limb_extension_both,46.666666666666664,30.550504633038933,8
+S2 official,CNN_w8 sc_z,A12 squat,6.060606060606061,10.49727762162956,8
+S2 official,CNN_w8 sc_z,A13 raising_left_hand,0.0,0.0,8
+S2 official,CNN_w8 sc_z,A14 raising_right_hand,21.33853151397011,8.151909121414723,8
+S2 official,CNN_w8 sc_z,A15 lunge_toward_left_side,31.26651126651127,4.8675734453338055,8
+S2 official,CNN_w8 sc_z,A16 lunge_toward_right_side,33.71320037986705,3.1511225114980173,8
+S2 official,CNN_w8 sc_z,A17 waving_left_hand,18.28282828282828,1.6689607719048807,8
+S2 official,CNN_w8 sc_z,A18 waving_right_hand,20.306513409961685,17.819181539055148,8
+S2 official,CNN_w8 sc_z,A19 picking_up_things,23.23232323232323,20.176751874179978,8
+S2 official,CNN_w8 sc_z,A20 throwing_toward_left,12.40981240981241,10.755927938576754,8
+S2 official,CNN_w8 sc_z,A21 throwing_toward_right,0.0,0.0,8
+S2 official,CNN_w8 sc_z,A22 kicking_toward_left,4.444444444444445,7.698003589195011,8
+S2 official,CNN_w8 sc_z,A23 kicking_toward_right,0.0,0.0,8
+S2 official,CNN_w8 sc_z,A24 body_extension_left,12.535612535612536,11.38175746748614,8
+S2 official,CNN_w8 sc_z,A25 body_extension_right,7.407407407407407,12.830005981991683,8
+S2 official,CNN_w8 sc_z,A26 jumping_up,45.17602495543672,13.788874548224783,8
+S2 official,CNN_w8 sc_z,A27 bowing,23.58974358974359,20.944182417089372,8
+S2 official,CNN_w8_robust sc_z,A01 stretching_relaxing,31.62393162393162,30.804822719555727,8
+S2 official,CNN_w8_robust sc_z,A02 chest_expansion_h,20.992400141392718,7.403401485078893,8
+S2 official,CNN_w8_robust sc_z,A03 chest_expansion_v,12.121212121212123,20.99455524325912,8
+S2 official,CNN_w8_robust sc_z,A04 twist_left,22.424242424242422,20.436018545560444,8
+S2 official,CNN_w8_robust sc_z,A05 twist_right,35.13251454427925,11.32343150850555,8
+S2 official,CNN_w8_robust sc_z,A06 mark_time,34.14529914529915,6.525040692416756,8
+S2 official,CNN_w8_robust sc_z,A07 limb_extension_left,17.67676767676768,18.202849788828384,8
+S2 official,CNN_w8_robust sc_z,A08 limb_extension_right,17.663817663817664,15.883031184918922,8
+S2 official,CNN_w8_robust sc_z,A09 lunge_toward_left_front,27.501256913021617,5.1598996908790244,8
+S2 official,CNN_w8_robust sc_z,A10 lunge_toward_right_front,23.313840155945417,2.9619368285727234,8
+S2 official,CNN_w8_robust sc_z,A11 limb_extension_both,53.41880341880343,21.99505851702184,8
+S2 official,CNN_w8_robust sc_z,A12 squat,17.35042735042735,2.3824546777378384,8
+S2 official,CNN_w8_robust sc_z,A13 raising_left_hand,8.88888888888889,15.396007178390022,8
+S2 official,CNN_w8_robust sc_z,A14 raising_right_hand,23.253588516746408,7.2670589847516505,8
+S2 official,CNN_w8_robust sc_z,A15 lunge_toward_left_side,30.5982905982906,27.52242924108018,8
+S2 official,CNN_w8_robust sc_z,A16 lunge_toward_right_side,17.14975845410628,17.39633582611675,8
+S2 official,CNN_w8_robust sc_z,A17 waving_left_hand,14.444444444444443,13.47150628109127,8
+S2 official,CNN_w8_robust sc_z,A18 waving_right_hand,16.81329423264907,16.17251758172712,8
+S2 official,CNN_w8_robust sc_z,A19 picking_up_things,26.190476190476186,8.584645893961879,8
+S2 official,CNN_w8_robust sc_z,A20 throwing_toward_left,13.398692810457513,12.100332406257266,8
+S2 official,CNN_w8_robust sc_z,A21 throwing_toward_right,3.508771929824561,6.077371254627638,8
+S2 official,CNN_w8_robust sc_z,A22 kicking_toward_left,25.820105820105823,3.2581596440932596,8
+S2 official,CNN_w8_robust sc_z,A23 kicking_toward_right,8.88888888888889,15.396007178390022,8
+S2 official,CNN_w8_robust sc_z,A24 body_extension_left,3.9215686274509802,6.7923561081132435,8
+S2 official,CNN_w8_robust sc_z,A25 body_extension_right,3.3333333333333335,5.773502691896257,8
+S2 official,CNN_w8_robust sc_z,A26 jumping_up,43.611111111111114,17.99562704082835,8
+S2 official,CNN_w8_robust sc_z,A27 bowing,18.58974358974359,16.355577977144968,8
+S2 official,ResNet-18 global_z,A01 stretching_relaxing,11.0105580693816,9.602289015020817,8
+S2 official,ResNet-18 global_z,A02 chest_expansion_h,4.444444444444445,7.698003589195011,8
+S2 official,ResNet-18 global_z,A03 chest_expansion_v,0.0,0.0,8
+S2 official,ResNet-18 global_z,A04 twist_left,3.7037037037037037,6.415002990995841,8
+S2 official,ResNet-18 global_z,A05 twist_right,0.0,0.0,8
+S2 official,ResNet-18 global_z,A06 mark_time,17.366946778711483,15.250036514079776,8
+S2 official,ResNet-18 global_z,A07 limb_extension_left,8.683473389355742,7.625018257039887,8
+S2 official,ResNet-18 global_z,A08 limb_extension_right,3.9215686274509802,6.7923561081132435,8
+S2 official,ResNet-18 global_z,A09 lunge_toward_left_front,7.017543859649122,12.154742509255277,8
+S2 official,ResNet-18 global_z,A10 lunge_toward_right_front,29.273504273504273,15.201005480198642,8
+S2 official,ResNet-18 global_z,A11 limb_extension_both,18.88888888888889,20.09237924447236,8
+S2 official,ResNet-18 global_z,A12 squat,31.193926846100755,12.867013166771061,8
+S2 official,ResNet-18 global_z,A13 raising_left_hand,15.90643274853801,4.456738920060268,8
+S2 official,ResNet-18 global_z,A14 raising_right_hand,10.227272727272728,9.301537240764148,8
+S2 official,ResNet-18 global_z,A15 lunge_toward_left_side,33.33333333333333,0.0,8
+S2 official,ResNet-18 global_z,A16 lunge_toward_right_side,34.76190476190476,16.12732783035819,8
+S2 official,ResNet-18 global_z,A17 waving_left_hand,13.494218200100553,1.815309658545482,8
+S2 official,ResNet-18 global_z,A18 waving_right_hand,3.7037037037037037,6.415002990995841,8
+S2 official,ResNet-18 global_z,A19 picking_up_things,11.582024113993421,2.7995049696003687,8
+S2 official,ResNet-18 global_z,A20 throwing_toward_left,11.099176512710345,10.572976512052065,8
+S2 official,ResNet-18 global_z,A21 throwing_toward_right,0.0,0.0,8
+S2 official,ResNet-18 global_z,A22 kicking_toward_left,41.05820105820106,16.560762039779583,8
+S2 official,ResNet-18 global_z,A23 kicking_toward_right,21.11111111111111,5.091750772173157,8
+S2 official,ResNet-18 global_z,A24 body_extension_left,22.00980392156863,8.848412625872122,8
+S2 official,ResNet-18 global_z,A25 body_extension_right,27.179487179487182,6.2176182835805855,8
+S2 official,ResNet-18 global_z,A26 jumping_up,32.89241622574956,3.0661972928948362,8
+S2 official,ResNet-18 global_z,A27 bowing,18.298620113502142,11.69752267156075,8
+S2 official,ResNet-18 sc_z,A01 stretching_relaxing,38.78787878787879,2.09945552432591,8
+S2 official,ResNet-18 sc_z,A02 chest_expansion_h,8.611111111111112,7.4690720331937515,8
+S2 official,ResNet-18 sc_z,A03 chest_expansion_v,16.722408026755854,17.42985180039516,8
+S2 official,ResNet-18 sc_z,A04 twist_left,11.616161616161614,10.088375937089989,8
+S2 official,ResNet-18 sc_z,A05 twist_right,16.430976430976433,4.69597397215115,8
+S2 official,ResNet-18 sc_z,A06 mark_time,42.96296296296296,2.566001196398336,8
+S2 official,ResNet-18 sc_z,A07 limb_extension_left,10.588235294117647,10.051769112138272,8
+S2 official,ResNet-18 sc_z,A08 limb_extension_right,3.7037037037037037,6.415002990995841,8
+S2 official,ResNet-18 sc_z,A09 lunge_toward_left_front,24.787581699346404,12.132361193632896,8
+S2 official,ResNet-18 sc_z,A10 lunge_toward_right_front,11.188811188811188,9.79020979020979,8
+S2 official,ResNet-18 sc_z,A11 limb_extension_both,30.735930735930737,4.916803762597643,8
+S2 official,ResNet-18 sc_z,A12 squat,23.333333333333332,5.77350269189626,8
+S2 official,ResNet-18 sc_z,A13 raising_left_hand,4.761904761904762,8.247860988423223,8
+S2 official,ResNet-18 sc_z,A14 raising_right_hand,15.654520917678811,5.268345828864543,8
+S2 official,ResNet-18 sc_z,A15 lunge_toward_left_side,34.276018099547514,11.439890380177818,8
+S2 official,ResNet-18 sc_z,A16 lunge_toward_right_side,28.478057889822594,4.902627672390317,8
+S2 official,ResNet-18 sc_z,A17 waving_left_hand,21.07892107892108,8.61518907586429,8
+S2 official,ResNet-18 sc_z,A18 waving_right_hand,13.333333333333334,23.09401076758503,8
+S2 official,ResNet-18 sc_z,A19 picking_up_things,24.76190476190476,9.66561101437354,8
+S2 official,ResNet-18 sc_z,A20 throwing_toward_left,19.03194844371315,4.13841371964259,8
+S2 official,ResNet-18 sc_z,A21 throwing_toward_right,5.128205128205129,8.88231183368655,8
+S2 official,ResNet-18 sc_z,A22 kicking_toward_left,25.11904761904762,15.812732749490287,8
+S2 official,ResNet-18 sc_z,A23 kicking_toward_right,27.152014652014653,11.125808333670284,8
+S2 official,ResNet-18 sc_z,A24 body_extension_left,10.822510822510822,9.572876358223368,8
+S2 official,ResNet-18 sc_z,A25 body_extension_right,46.388028895768834,3.9898861552576506,8
+S2 official,ResNet-18 sc_z,A26 jumping_up,49.02534113060429,4.179684530680617,8
+S2 official,ResNet-18 sc_z,A27 bowing,44.53617704391698,2.4780539221172067,8
+S3 official,CNN_w8 global_z,A01 stretching_relaxing,9.206349206349207,7.987140079624841,10
+S3 official,CNN_w8 global_z,A02 chest_expansion_h,16.402116402116402,16.672964292686483,10
+S3 official,CNN_w8 global_z,A03 chest_expansion_v,7.660455486542443,7.198897992013959,10
+S3 official,CNN_w8 global_z,A04 twist_left,7.69437718590261,6.962321488840821,10
+S3 official,CNN_w8 global_z,A05 twist_right,0.0,0.0,10
+S3 official,CNN_w8 global_z,A06 mark_time,20.853565039611553,6.875043325317709,10
+S3 official,CNN_w8 global_z,A07 limb_extension_left,0.0,0.0,10
+S3 official,CNN_w8 global_z,A08 limb_extension_right,6.060606060606061,10.49727762162956,10
+S3 official,CNN_w8 global_z,A09 lunge_toward_left_front,4.25531914893617,7.370428968378201,10
+S3 official,CNN_w8 global_z,A10 lunge_toward_right_front,4.597701149425287,7.963451988822424,10
+S3 official,CNN_w8 global_z,A11 limb_extension_both,4.444444444444445,7.698003589195011,10
+S3 official,CNN_w8 global_z,A12 squat,9.391124871001033,8.878128468112743,10
+S3 official,CNN_w8 global_z,A13 raising_left_hand,14.750402576489535,6.873724481522241,10
+S3 official,CNN_w8 global_z,A14 raising_right_hand,0.0,0.0,10
+S3 official,CNN_w8 global_z,A15 lunge_toward_left_side,0.0,0.0,10
+S3 official,CNN_w8 global_z,A16 lunge_toward_right_side,12.698412698412698,21.9942959691286,10
+S3 official,CNN_w8 global_z,A17 waving_left_hand,9.057239057239057,2.6539591109681555,10
+S3 official,CNN_w8 global_z,A18 waving_right_hand,29.542483660130724,4.981061145949713,10
+S3 official,CNN_w8 global_z,A19 picking_up_things,0.0,0.0,10
+S3 official,CNN_w8 global_z,A20 throwing_toward_left,13.480281901334534,7.702210131135872,10
+S3 official,CNN_w8 global_z,A21 throwing_toward_right,0.0,0.0,10
+S3 official,CNN_w8 global_z,A22 kicking_toward_left,0.0,0.0,10
+S3 official,CNN_w8 global_z,A23 kicking_toward_right,3.3333333333333335,5.773502691896257,10
+S3 official,CNN_w8 global_z,A24 body_extension_left,20.923076923076923,18.1303629078846,10
+S3 official,CNN_w8 global_z,A25 body_extension_right,5.5555555555555545,9.622504486493762,10
+S3 official,CNN_w8 global_z,A26 jumping_up,42.00375490698071,2.9610963262152112,10
+S3 official,CNN_w8 global_z,A27 bowing,0.0,0.0,10
+S3 official,CNN_w8 sc_z,A01 stretching_relaxing,15.0,4.330127018922194,10
+S3 official,CNN_w8 sc_z,A02 chest_expansion_h,43.222871994801814,8.281763838061845,10
+S3 official,CNN_w8 sc_z,A03 chest_expansion_v,7.407407407407407,12.830005981991683,10
+S3 official,CNN_w8 sc_z,A04 twist_left,0.0,0.0,10
+S3 official,CNN_w8 sc_z,A05 twist_right,21.037037037037038,10.482986412050067,10
+S3 official,CNN_w8 sc_z,A06 mark_time,20.785440613026818,4.167492321418984,10
+S3 official,CNN_w8 sc_z,A07 limb_extension_left,23.427552839317546,5.195554103508688,10
+S3 official,CNN_w8 sc_z,A08 limb_extension_right,10.317460317460316,9.014140231429005,10
+S3 official,CNN_w8 sc_z,A09 lunge_toward_left_front,10.095238095238095,8.784649567695395,10
+S3 official,CNN_w8 sc_z,A10 lunge_toward_right_front,0.0,0.0,10
+S3 official,CNN_w8 sc_z,A11 limb_extension_both,49.1031500319426,3.068520932967845,10
+S3 official,CNN_w8 sc_z,A12 squat,0.0,0.0,10
+S3 official,CNN_w8 sc_z,A13 raising_left_hand,5.128205128205129,8.88231183368655,10
+S3 official,CNN_w8 sc_z,A14 raising_right_hand,3.0303030303030307,5.24863881081478,10
+S3 official,CNN_w8 sc_z,A15 lunge_toward_left_side,20.07770007770008,5.87511245892862,10
+S3 official,CNN_w8 sc_z,A16 lunge_toward_right_side,45.96996996996997,2.453716248087548,10
+S3 official,CNN_w8 sc_z,A17 waving_left_hand,24.184704184704184,10.590175694611037,10
+S3 official,CNN_w8 sc_z,A18 waving_right_hand,49.04190791287565,6.484018018417067,10
+S3 official,CNN_w8 sc_z,A19 picking_up_things,6.349206349206349,10.9971479845643,10
+S3 official,CNN_w8 sc_z,A20 throwing_toward_left,17.96477850399419,10.108745134649025,10
+S3 official,CNN_w8 sc_z,A21 throwing_toward_right,0.0,0.0,10
+S3 official,CNN_w8 sc_z,A22 kicking_toward_left,3.1746031746031744,5.49857399228215,10
+S3 official,CNN_w8 sc_z,A23 kicking_toward_right,11.443932411674346,10.788562057863752,10
+S3 official,CNN_w8 sc_z,A24 body_extension_left,0.0,0.0,10
+S3 official,CNN_w8 sc_z,A25 body_extension_right,3.0303030303030307,5.2486388108147795,10
+S3 official,CNN_w8 sc_z,A26 jumping_up,44.492753623188406,5.076602866126665,10
+S3 official,CNN_w8 sc_z,A27 bowing,7.407407407407407,12.830005981991683,10
+S3 official,CNN_w8_robust sc_z,A01 stretching_relaxing,5.333333333333333,9.237604307034013,10
+S3 official,CNN_w8_robust sc_z,A02 chest_expansion_h,37.15913715913716,8.016255053990356,10
+S3 official,CNN_w8_robust sc_z,A03 chest_expansion_v,12.121212121212123,10.49727762162956,10
+S3 official,CNN_w8_robust sc_z,A04 twist_left,4.761904761904762,8.247860988423223,10
+S3 official,CNN_w8_robust sc_z,A05 twist_right,16.7989417989418,7.277536880147577,10
+S3 official,CNN_w8_robust sc_z,A06 mark_time,22.840600259955096,13.247675152020847,10
+S3 official,CNN_w8_robust sc_z,A07 limb_extension_left,20.712620712620712,6.948145910486833,10
+S3 official,CNN_w8_robust sc_z,A08 limb_extension_right,5.128205128205129,8.88231183368655,10
+S3 official,CNN_w8_robust sc_z,A09 lunge_toward_left_front,12.329434697855751,4.724582841370901,10
+S3 official,CNN_w8_robust sc_z,A10 lunge_toward_right_front,0.0,0.0,10
+S3 official,CNN_w8_robust sc_z,A11 limb_extension_both,29.66507177033493,26.947613091538223,10
+S3 official,CNN_w8_robust sc_z,A12 squat,0.0,0.0,10
+S3 official,CNN_w8_robust sc_z,A13 raising_left_hand,4.878048780487805,8.449028329604278,10
+S3 official,CNN_w8_robust sc_z,A14 raising_right_hand,0.0,0.0,10
+S3 official,CNN_w8_robust sc_z,A15 lunge_toward_left_side,9.259259259259258,8.486251286955259,10
+S3 official,CNN_w8_robust sc_z,A16 lunge_toward_right_side,31.082621082621085,9.448343292905516,10
+S3 official,CNN_w8_robust sc_z,A17 waving_left_hand,24.258639910813827,13.669290882918379,10
+S3 official,CNN_w8_robust sc_z,A18 waving_right_hand,41.69915529564653,10.136491290473094,10
+S3 official,CNN_w8_robust sc_z,A19 picking_up_things,7.294117647058823,8.092886363256396,10
+S3 official,CNN_w8_robust sc_z,A20 throwing_toward_left,16.93548387096774,14.672101127951816,10
+S3 official,CNN_w8_robust sc_z,A21 throwing_toward_right,0.0,0.0,10
+S3 official,CNN_w8_robust sc_z,A22 kicking_toward_left,0.0,0.0,10
+S3 official,CNN_w8_robust sc_z,A23 kicking_toward_right,8.46376811594203,8.704922594641605,10
+S3 official,CNN_w8_robust sc_z,A24 body_extension_left,2.0202020202020203,3.499092540543186,10
+S3 official,CNN_w8_robust sc_z,A25 body_extension_right,2.5641025641025643,4.441155916843275,10
+S3 official,CNN_w8_robust sc_z,A26 jumping_up,39.833333333333336,9.22406273468114,10
+S3 official,CNN_w8_robust sc_z,A27 bowing,7.407407407407407,12.830005981991683,10
+S3 official,ResNet-18 global_z,A01 stretching_relaxing,1.5873015873015872,2.749286996141075,10
+S3 official,ResNet-18 global_z,A02 chest_expansion_h,3.9215686274509802,6.7923561081132435,10
+S3 official,ResNet-18 global_z,A03 chest_expansion_v,0.0,0.0,10
+S3 official,ResNet-18 global_z,A04 twist_left,12.46376811594203,6.047958905794013,10
+S3 official,ResNet-18 global_z,A05 twist_right,0.0,0.0,10
+S3 official,ResNet-18 global_z,A06 mark_time,10.822510822510822,9.572876358223368,10
+S3 official,ResNet-18 global_z,A07 limb_extension_left,0.0,0.0,10
+S3 official,ResNet-18 global_z,A08 limb_extension_right,6.060606060606061,10.497277621629559,10
+S3 official,ResNet-18 global_z,A09 lunge_toward_left_front,4.761904761904762,8.247860988423223,10
+S3 official,ResNet-18 global_z,A10 lunge_toward_right_front,13.542500631108226,7.28704795308133,10
+S3 official,ResNet-18 global_z,A11 limb_extension_both,9.206349206349207,7.987140079624841,10
+S3 official,ResNet-18 global_z,A12 squat,0.0,0.0,10
+S3 official,ResNet-18 global_z,A13 raising_left_hand,3.9215686274509802,6.7923561081132435,10
+S3 official,ResNet-18 global_z,A14 raising_right_hand,3.9215686274509802,6.7923561081132435,10
+S3 official,ResNet-18 global_z,A15 lunge_toward_left_side,13.554175293305727,0.6498968870665864,10
+S3 official,ResNet-18 global_z,A16 lunge_toward_right_side,5.5555555555555545,9.622504486493762,10
+S3 official,ResNet-18 global_z,A17 waving_left_hand,3.252032520325203,5.6326855530695195,10
+S3 official,ResNet-18 global_z,A18 waving_right_hand,6.060606060606061,10.49727762162956,10
+S3 official,ResNet-18 global_z,A19 picking_up_things,4.166666666666667,7.216878364870322,10
+S3 official,ResNet-18 global_z,A20 throwing_toward_left,4.686868686868687,4.173172148258701,10
+S3 official,ResNet-18 global_z,A21 throwing_toward_right,0.0,0.0,10
+S3 official,ResNet-18 global_z,A22 kicking_toward_left,3.9215686274509802,6.7923561081132435,10
+S3 official,ResNet-18 global_z,A23 kicking_toward_right,0.0,0.0,10
+S3 official,ResNet-18 global_z,A24 body_extension_left,0.0,0.0,10
+S3 official,ResNet-18 global_z,A25 body_extension_right,0.0,0.0,10
+S3 official,ResNet-18 global_z,A26 jumping_up,20.967741935483872,9.372289757394725,10
+S3 official,ResNet-18 global_z,A27 bowing,0.0,0.0,10
+S3 official,ResNet-18 sc_z,A01 stretching_relaxing,32.592592592592595,10.264004785593345,10
+S3 official,ResNet-18 sc_z,A02 chest_expansion_h,20.026315789473685,10.156769776812357,10
+S3 official,ResNet-18 sc_z,A03 chest_expansion_v,12.5,4.166666666666666,10
+S3 official,ResNet-18 sc_z,A04 twist_left,9.523809523809524,16.495721976846447,10
+S3 official,ResNet-18 sc_z,A05 twist_right,0.0,0.0,10
+S3 official,ResNet-18 sc_z,A06 mark_time,17.777777777777775,16.77740985615722,10
+S3 official,ResNet-18 sc_z,A07 limb_extension_left,14.334554334554335,1.0265127988758829,10
+S3 official,ResNet-18 sc_z,A08 limb_extension_right,5.128205128205129,8.88231183368655,10
+S3 official,ResNet-18 sc_z,A09 lunge_toward_left_front,3.0303030303030307,5.2486388108147795,10
+S3 official,ResNet-18 sc_z,A10 lunge_toward_right_front,15.01831501831502,0.6344508452633258,10
+S3 official,ResNet-18 sc_z,A11 limb_extension_both,21.634738186462325,15.96121555001346,10
+S3 official,ResNet-18 sc_z,A12 squat,2.7777777777777772,4.811252243246881,10
+S3 official,ResNet-18 sc_z,A13 raising_left_hand,9.675709865463185,2.8325924289084226,10
+S3 official,ResNet-18 sc_z,A14 raising_right_hand,18.275635613096913,8.04738670088371,10
+S3 official,ResNet-18 sc_z,A15 lunge_toward_left_side,17.857142857142858,15.567496226930976,10
+S3 official,ResNet-18 sc_z,A16 lunge_toward_right_side,20.098039215686274,13.160189959469413,10
+S3 official,ResNet-18 sc_z,A17 waving_left_hand,16.00566083324704,4.792742092012901,10
+S3 official,ResNet-18 sc_z,A18 waving_right_hand,46.63742690058479,13.690488138724525,10
+S3 official,ResNet-18 sc_z,A19 picking_up_things,12.275132275132274,7.213641044298101,10
+S3 official,ResNet-18 sc_z,A20 throwing_toward_left,6.507936507936509,5.6410652837831305,10
+S3 official,ResNet-18 sc_z,A21 throwing_toward_right,0.0,0.0,10
+S3 official,ResNet-18 sc_z,A22 kicking_toward_left,0.0,0.0,10
+S3 official,ResNet-18 sc_z,A23 kicking_toward_right,5.333333333333333,9.237604307034013,10
+S3 official,ResNet-18 sc_z,A24 body_extension_left,15.686274509803921,13.584712216226487,10
+S3 official,ResNet-18 sc_z,A25 body_extension_right,5.128205128205129,8.88231183368655,10
+S3 official,ResNet-18 sc_z,A26 jumping_up,38.44017094017094,8.600341083604084,10
+S3 official,ResNet-18 sc_z,A27 bowing,3.1746031746031744,5.49857399228215,10

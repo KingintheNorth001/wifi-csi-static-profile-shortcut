@@ -1,0 +1,101 @@
+model,split,cls,f1_mean,f1_std,n
+CNN_w8 global_z,ID,jumping,89.49162010869861,0.5905849078826939,432
+CNN_w8 global_z,ID,running,89.72207030353199,0.5087931668876139,609
+CNN_w8 global_z,ID,seated-breathing,93.83868613088332,0.6041750322394018,562
+CNN_w8 global_z,ID,walking,97.00224012288986,0.09225775284379553,2388
+CNN_w8 global_z,ID,waving hand,94.36183287554572,0.3601313303360019,611
+CNN_w8 global_z,cross-device,jumping,29.096147253762794,4.211455491859402,890
+CNN_w8 global_z,cross-device,running,25.116645049308644,4.495214799122646,1328
+CNN_w8 global_z,cross-device,seated-breathing,37.581838174591105,17.07217183706196,1185
+CNN_w8 global_z,cross-device,walking,51.47199367420717,5.66294895935877,4899
+CNN_w8 global_z,cross-device,waving hand,29.994645766277568,9.72083361133427,1329
+CNN_w8 global_z,cross-env,jumping,10.58982282724905,0.7358178653713137,651
+CNN_w8 global_z,cross-env,running,14.532281054325102,6.033756249445973,847
+CNN_w8 global_z,cross-env,seated-breathing,36.485938356259375,5.223085541045482,860
+CNN_w8 global_z,cross-env,walking,56.849857326730664,6.055499490704148,3414
+CNN_w8 global_z,cross-env,waving hand,19.891996568944723,4.571271554697609,878
+CNN_w8 global_z,cross-user,jumping,29.374473020338282,4.442886725543824,1086
+CNN_w8 global_z,cross-user,running,26.200625274637762,3.504999884933992,1715
+CNN_w8 global_z,cross-user,seated-breathing,51.91886172735965,9.532988248571732,1596
+CNN_w8 global_z,cross-user,walking,70.03491237424059,4.644047073493415,6118
+CNN_w8 global_z,cross-user,waving hand,20.541299875035875,9.241676438589053,1594
+CNN_w8 sc_z,ID,jumping,70.00196904553508,0.6237874678011146,432
+CNN_w8 sc_z,ID,running,71.40021361638158,1.829098424751953,609
+CNN_w8 sc_z,ID,seated-breathing,83.83389463130843,0.6982000158937429,562
+CNN_w8 sc_z,ID,walking,86.12297140972062,0.1996583525612946,2388
+CNN_w8 sc_z,ID,waving hand,79.11102615911693,1.886610069823265,611
+CNN_w8 sc_z,cross-device,jumping,56.33590748515602,1.1854164457802456,890
+CNN_w8 sc_z,cross-device,running,39.173602592816025,0.9184660045630835,1328
+CNN_w8 sc_z,cross-device,seated-breathing,80.76851774553832,0.5418297520292406,1185
+CNN_w8 sc_z,cross-device,walking,72.69930007239803,0.2669796822123791,4899
+CNN_w8 sc_z,cross-device,waving hand,62.2274008873313,1.9072144954146508,1329
+CNN_w8 sc_z,cross-env,jumping,33.067196604980516,0.5842632915240891,651
+CNN_w8 sc_z,cross-env,running,10.06977125403584,4.275583543935873,847
+CNN_w8 sc_z,cross-env,seated-breathing,74.52741332540553,1.109917059852997,860
+CNN_w8 sc_z,cross-env,walking,74.97717126969168,0.727428986737895,3414
+CNN_w8 sc_z,cross-env,waving hand,53.37955746888944,3.1741324656120833,878
+CNN_w8 sc_z,cross-user,jumping,57.53835872597975,4.098241191579588,1086
+CNN_w8 sc_z,cross-user,running,33.78616758684848,0.7796283259908325,1715
+CNN_w8 sc_z,cross-user,seated-breathing,80.86522871287256,1.6223132641461067,1596
+CNN_w8 sc_z,cross-user,walking,70.96710961069898,1.6429713714230754,6118
+CNN_w8 sc_z,cross-user,waving hand,44.801353899094806,6.44541198677827,1594
+CNN_w8 static_only,ID,jumping,88.24149574772476,0.9500976819562029,432
+CNN_w8 static_only,ID,running,90.3787372869757,0.10524392950348312,609
+CNN_w8 static_only,ID,seated-breathing,94.25480862201702,0.7754313685605363,562
+CNN_w8 static_only,ID,walking,96.99300192040637,0.1334717980798682,2388
+CNN_w8 static_only,ID,waving hand,94.43740298375273,0.436087252177507,611
+CNN_w8 static_only,cross-device,jumping,15.61335120195036,6.126710267707762,890
+CNN_w8 static_only,cross-device,running,6.8627650602271855,3.9536449199100203,1328
+CNN_w8 static_only,cross-device,seated-breathing,13.76392047909025,7.469765553881605,1185
+CNN_w8 static_only,cross-device,walking,55.628232457867874,4.52969161385969,4899
+CNN_w8 static_only,cross-device,waving hand,21.485471137167526,7.094542074705158,1329
+CNN_w8 static_only,cross-env,jumping,10.362721978743531,2.518213454993964,651
+CNN_w8 static_only,cross-env,running,14.684284867265466,3.941276357170937,847
+CNN_w8 static_only,cross-env,seated-breathing,19.22229392580436,9.24292722400384,860
+CNN_w8 static_only,cross-env,walking,48.07376444350718,1.2870327537283865,3414
+CNN_w8 static_only,cross-env,waving hand,12.107798067845678,7.420857235383297,878
+CNN_w8 static_only,cross-user,jumping,14.307399044227347,2.37916324004773,1086
+CNN_w8 static_only,cross-user,running,8.952092146676899,4.341571693139894,1715
+CNN_w8 static_only,cross-user,seated-breathing,14.812291281791119,7.029690851722103,1596
+CNN_w8 static_only,cross-user,walking,69.57860348115746,2.693502430133901,6118
+CNN_w8 static_only,cross-user,waving hand,17.100399077010334,5.814857044530519,1594
+ResNet-18 official_z (official code),ID,jumping,96.73659673659674,0.0,432
+ResNet-18 official_z (official code),ID,running,97.5328947368421,0.0,609
+ResNet-18 official_z (official code),ID,seated-breathing,99.20141969831411,0.0,562
+ResNet-18 official_z (official code),ID,walking,99.70699037254082,0.0,2388
+ResNet-18 official_z (official code),ID,waving hand,98.77551020408163,0.0,611
+ResNet-18 official_z (official code),cross-device,jumping,12.868632707774799,0.0,890
+ResNet-18 official_z (official code),cross-device,running,16.694269625703875,0.0,1328
+ResNet-18 official_z (official code),cross-device,seated-breathing,39.82707376384761,0.0,1185
+ResNet-18 official_z (official code),cross-device,walking,40.357974745617256,0.0,4899
+ResNet-18 official_z (official code),cross-device,waving hand,15.090824406148112,0.0,1329
+ResNet-18 official_z (official code),cross-env,jumping,9.247648902821316,0.0,651
+ResNet-18 official_z (official code),cross-env,running,11.122278056951423,0.0,847
+ResNet-18 official_z (official code),cross-env,seated-breathing,17.745302713987474,0.0,860
+ResNet-18 official_z (official code),cross-env,walking,49.97711670480549,0.0,3414
+ResNet-18 official_z (official code),cross-env,waving hand,16.25163826998689,0.0,878
+ResNet-18 official_z (official code),cross-user,jumping,9.840310746655158,0.0,1086
+ResNet-18 official_z (official code),cross-user,running,10.976058931860038,0.0,1715
+ResNet-18 official_z (official code),cross-user,seated-breathing,28.877503493246394,0.0,1596
+ResNet-18 official_z (official code),cross-user,walking,67.07738135535847,0.0,6118
+ResNet-18 official_z (official code),cross-user,waving hand,17.724867724867725,0.0,1594
+ResNet-18 sc_z (official code),ID,jumping,72.27488151658767,0.0,432
+ResNet-18 sc_z (official code),ID,running,71.61654135338345,0.0,609
+ResNet-18 sc_z (official code),ID,seated-breathing,90.48938134810712,0.0,562
+ResNet-18 sc_z (official code),ID,walking,90.71954210956665,0.0,2388
+ResNet-18 sc_z (official code),ID,waving hand,81.30204390613171,0.0,611
+ResNet-18 sc_z (official code),cross-device,jumping,44.50867052023121,0.0,890
+ResNet-18 sc_z (official code),cross-device,running,26.69926650366748,0.0,1328
+ResNet-18 sc_z (official code),cross-device,seated-breathing,80.14876801487681,0.0,1185
+ResNet-18 sc_z (official code),cross-device,walking,73.58805618308614,0.0,4899
+ResNet-18 sc_z (official code),cross-device,waving hand,44.99822000711997,0.0,1329
+ResNet-18 sc_z (official code),cross-env,jumping,24.250499666888743,0.0,651
+ResNet-18 sc_z (official code),cross-env,running,8.316831683168317,0.0,847
+ResNet-18 sc_z (official code),cross-env,seated-breathing,62.88819875776398,0.0,860
+ResNet-18 sc_z (official code),cross-env,walking,75.30311017395888,0.0,3414
+ResNet-18 sc_z (official code),cross-env,waving hand,53.42394145321484,0.0,878
+ResNet-18 sc_z (official code),cross-user,jumping,41.11812443642921,0.0,1086
+ResNet-18 sc_z (official code),cross-user,running,17.33102253032929,0.0,1715
+ResNet-18 sc_z (official code),cross-user,seated-breathing,81.84794470716625,0.0,1596
+ResNet-18 sc_z (official code),cross-user,walking,74.63067116610424,0.0,6118
+ResNet-18 sc_z (official code),cross-user,waving hand,33.652259980204555,0.0,1594

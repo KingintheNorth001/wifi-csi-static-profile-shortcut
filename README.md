@@ -16,7 +16,7 @@ x_scz = (x - x.mean(dim=-1, keepdim=True)) / (x.std(dim=-1, keepdim=True) + eps)
 | Folder | What it holds |
 |---|---|
 | `csibench/` | CSI-Bench pool builder and training scripts (`c03`, `c06`, `c17`, `c19`, `c21`), one Kaggle cell each |
-| `kaggle/` | Self-contained Kaggle cells `k01`–`k11` that produce the CSI-Bench results |
+| `kaggle/` | Self-contained Kaggle cells `k01`–`k12` that produce the CSI-Bench results |
 | `mmfi/` | MM-Fi cache builder, data layer, experiment queue, experiments and analyses |
 | `analysis/` | Statistics and the paper figures |
 | `results/` | Result tables behind the paper (`kaggle/` = CSI-Bench, `mmfi/` = MM-Fi), enough to redraw the figures |
@@ -63,11 +63,14 @@ Folders can be moved with the environment variables `MMFI_CACHE`, `MMFI_INDEX` a
 | 3.3 Recording key, 10-window block and recording-disjoint splits | `kaggle/k11_recording_split.py` (first run `results/kaggle/recording_k11`: window, block, condition splits; current settings = k11b, `results/kaggle/recording_k11b`: whole recordings held out) |
 | 6.1 Comparison with published results | `kaggle/k01_split_check.py`, `kaggle/k02_rescore_metrics.py` |
 | 6.2 sc_z on ResNet-18, ViT, Transformer | `kaggle/k03_scz_strong_baselines.py` |
+| 6.2 Per-class F1 and confusion matrices (CSI-Bench) | `analysis/per_class_csibench.py` (reads the k05/k06 `preds/` folders; set `KAGGLE_RESULTS`), output `results/kaggle/per_class` |
 | 6.3 sc_z inside the official CSI-Bench code | `kaggle/k05_official_pipeline_scz.py` |
 | 7 Input ablation and debiasing | `kaggle/k06_input_ablation.py`, `kaggle/k07_sp_debias.py` |
 | 8 MM-Fi replication | `mmfi/run_queue.py`, `mmfi/analysis/*` |
+| 8 MM-Fi per-class F1, confusions and left/right mirror errors | `mmfi/analysis/per_class_mmfi.py`, output `results/mmfi/per_class` |
 | 9 Efficiency | `kaggle/k10_edge_benchmark.py` |
 | Statistics and figures | `analysis/significance_csibench.py`, `analysis/paper_figures.py` |
+| Cluster bootstrap over recordings, conditions and contexts (CPU, saved predictions) | `kaggle/k12_cluster_bootstrap.py`; attach the k05/k06/k07 `preds/` folders and the pool |
 
 Seeds 42, 43 and 44 are used unless the paper says otherwise.
 
