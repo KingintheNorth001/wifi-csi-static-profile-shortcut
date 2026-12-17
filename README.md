@@ -69,7 +69,7 @@ Folders can be moved with the environment variables `MMFI_CACHE`, `MMFI_INDEX` a
 | 8 MM-Fi replication | `mmfi/run_queue.py`, `mmfi/analysis/*` |
 | 8 MM-Fi per-class F1, confusions and left/right mirror errors | `mmfi/analysis/per_class_mmfi.py`, output `results/mmfi/per_class` |
 | 9 Efficiency | `kaggle/k10_edge_benchmark.py` |
-| Statistics and figures | `analysis/significance_csibench.py`, `analysis/paper_figures.py` |
+| Statistics and figures | `kaggle/k12_cluster_bootstrap.py` (the tests in the paper: bootstrap over recording conditions); `analysis/significance_csibench.py` (older, window-level, superseded); `analysis/paper_figures.py` |
 | Cluster bootstrap over recordings, conditions and contexts (CPU, saved predictions) | `kaggle/k12_cluster_bootstrap.py`; attach the k05/k06/k07 `preds/` folders and the pool |
 
 Seeds 42, 43 and 44 are used unless the paper says otherwise.
